@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>반딧불 협곡 | Firefly Pass · 타워 디펜스</title>
   <meta name="theme-color" content="#071b24">
-  <meta name="description" content="세 가지 타워를 세우고 등불을 옮겨 다섯 번의 습격을 막아내세요. 반딧불 협곡의 실제 전투 영상과 조작법을 살펴보고 Windows용 게임을 다운로드하세요.">
+  <meta name="description" content="네 가지 포탑에 반딧불을 옮겨 도깨비왕의 습격을 막아보세요. 반딧불 협곡의 10웨이브 전투 영상과 유물, 포탑 공방을 살펴보고 Windows 게임을 내려받을 수 있습니다.">
   <link rel="canonical" href="https://oct28-yjkim.github.io/firefly-pass-releases/">
   <meta property="og:title" content="반딧불 협곡 · Firefly Pass">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:url" content="https://oct28-yjkim.github.io/firefly-pass-releases/">
-  <meta property="og:image" content="https://oct28-yjkim.github.io/firefly-pass-releases/assets/share.jpg">
-  <meta property="og:image:alt" content="등불이 켜진 숲길을 달리는 불여우와 연노탑">
-  <meta property="og:description" content="숲길을 따라 몰려오는 도깨비를 막아라! 세 가지 타워와 하나의 등불로 사원을 지키는 싱글 플레이 타워 디펜스.">
+  <meta property="og:image" content="https://oct28-yjkim.github.io/firefly-pass-releases/assets/share.jpg?v=041">
+  <meta property="og:image:alt" content="달빛 아래 반딧불을 바라보는 호랑이와 까치">
+  <meta property="og:description" content="반딧불을 옮겨 포탑에 힘을 실어주세요. 열 번의 습격을 막고 도깨비왕과 맞서는 한국 설화 타워 디펜스.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="lantern.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/cover.webp" as="image">
+  <link rel="icon" href="lantern.svg?v=041" type="image/svg+xml">
+  <link rel="preload" href="assets/cover.webp?v=041" as="image">
   <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="page.js"></script>
+  <link rel="stylesheet" href="style.css?v=041">
+  <script defer src="page.js?v=041"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -33,10 +33,10 @@
 <a class="skip" href="#intro">본문 바로가기</a>
 <header>
   <div class="wrap navrow">
-    <a class="brand" href="#intro"><img src="lantern.svg" alt="" width="35" height="45">반딧불 협곡</a>
+    <a class="brand" href="#intro"><img src="lantern.svg?v=041" alt="" width="35" height="45">반딧불 협곡</a>
     <nav id="sections" aria-label="페이지 메뉴">
       <a href="#intro" aria-current="location">게임 소개</a>
-      <a href="#towers">타워 도감</a>
+      <a href="#towers">포탑 도감</a>
       <a href="#scenes">게임 화면</a>
       <a href="#guide">조작법</a>
     </nav>
@@ -52,44 +52,52 @@
       <div class="hero-copy">
         <div class="english" lang="en"><i></i>Firefly Pass<i></i></div>
         <h1 id="game-title">반딧불 <em>협곡</em></h1>
-        <p>다섯 번의 습격을 막아내는 타워 디펜스.<br>세 가지 타워와 하나의 등불로 사원을 지켜내세요.</p>
+        <p>반딧불이 머무는 포탑은 더 빨리 공격합니다.<br>열 번의 습격을 막고 도깨비왕에게서 사원을 지키세요.</p>
         <div class="actions">
           <a class="btn primary" href="https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Windows 다운로드</a>
           <button class="btn watch" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>플레이 영상</button>
         </div>
-        <div class="meta"><span>Windows 64비트</span><span>한국어</span><span id="version">v0.2.1</span><span id="size">43.6 MB</span></div>
+        <div class="meta"><span>Windows 64비트</span><span>한국어</span><span id="version">v0.4.1</span><span id="size">53.4 MB</span></div>
       </div>
     </div>
-    <a class="down" href="#towers" aria-label="타워 도감 보기"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m6 14 12 10 12-10" stroke-width="1.5"/><path d="m15 10 3 4 3-4-3-4Z" fill="currentColor" stroke="none"/></svg></a>
+    <a class="down" href="#towers" aria-label="포탑 도감 보기"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m6 14 12 10 12-10" stroke-width="1.5"/><path d="m15 10 3 4 3-4-3-4Z" fill="currentColor" stroke="none"/></svg></a>
   </section>
   <section class="block towers" id="towers" aria-labelledby="tower-title">
     <div class="wrap">
-      <h2 id="tower-title"><i></i>타워 도감<i></i></h2>
-      <p class="lead">등불을 옮겨 보세요. 불이 켜진 타워 하나의 공격 속도가 <strong>70%</strong> 빨라집니다.</p>
-      <div class="tower-list" role="group" aria-label="등불을 켤 타워 선택">
-        <button class="tower" type="button" aria-pressed="true" data-time="0.43" aria-label="연노탑에 등불 켜기">
+      <h2 id="tower-title"><i></i>포탑 도감<i></i></h2>
+      <p class="lead">카드를 눌러 반딧불을 옮겨 보세요. 선택한 포탑의 공격 속도가 <strong>70%</strong> 빨라집니다.</p>
+      <div class="tower-list" role="group" aria-label="반딧불을 보낼 포탑 선택">
+        <button class="tower" type="button" aria-pressed="true" data-time="0.43" aria-label="연노탑에 반딧불 보내기">
           <span class="portrait"></span>
-          <span class="sigil"><img src="lantern.svg" loading="lazy" width="35" height="45" alt=""></span>
+          <span class="sigil"><img src="lantern.svg?v=041" loading="lazy" width="35" height="45" alt=""></span>
           <span class="tower-body"><span class="role">단일 속사</span>
           <b>연노탑</b><span class="description">화살을 빠르게 쏘아 한 적을 집중 공격합니다. 굽이 안쪽에 놓으면 한 번 지나간 적도 다시 노릴 수 있어요.</span>
           <span class="stats"><span>건설 비용 <b>80 금화</b></span><span>초당 공격 <b class="rate">3.95회</b></span></span>
-          <span class="lamp-action">등불 켜짐</span></span>
+          <span class="lamp-action">반딧불 머무는 중</span></span>
         </button>
-        <button class="tower" type="button" aria-pressed="false" data-time="1.30" aria-label="화포탑에 등불 켜기">
+        <button class="tower" type="button" aria-pressed="false" data-time="1.30" aria-label="화포탑에 반딧불 보내기">
           <span class="portrait"></span>
-          <span class="sigil"><img src="lantern.svg" loading="lazy" width="35" height="45" alt=""></span>
+          <span class="sigil"><img src="lantern.svg?v=041" loading="lazy" width="35" height="45" alt=""></span>
           <span class="tower-body"><span class="role">범위 폭발</span>
-          <b>화포탑</b><span class="description">포탄이 떨어진 주위의 적에게도 피해를 줍니다. 먹구름 떼가 한곳에 모일 때 등불을 옮겨 보세요.</span>
+          <b>화포탑</b><span class="description">포탄이 떨어진 주위의 적에게도 피해를 줍니다. 먹구름 떼가 한곳에 모일 때 반딧불을 옮겨 보세요.</span>
           <span class="stats"><span>건설 비용 <b>120 금화</b></span><span>초당 공격 <b class="rate">0.77회</b></span></span>
-          <span class="lamp-action">등불 옮기기</span></span>
+          <span class="lamp-action">반딧불 옮기기</span></span>
         </button>
-        <button class="tower" type="button" aria-pressed="false" data-time="0.74" aria-label="서리탑에 등불 켜기">
+        <button class="tower" type="button" aria-pressed="false" data-time="0.74" aria-label="서리탑에 반딧불 보내기">
           <span class="portrait"></span>
-          <span class="sigil"><img src="lantern.svg" loading="lazy" width="35" height="45" alt=""></span>
+          <span class="sigil"><img src="lantern.svg?v=041" loading="lazy" width="35" height="45" alt=""></span>
           <span class="tower-body"><span class="role">이동 둔화</span>
-          <b>서리탑</b><span class="description">얼음에 맞은 적의 발걸음을 늦춥니다. 불여우가 달려올 때 다른 타워가 한 발 더 쏠 시간을 벌어 줍니다.</span>
+          <b>서리탑</b><span class="description">얼음에 맞은 적의 발걸음을 늦춥니다. 불여우가 달려올 때 다른 포탑가 한 발 더 쏠 시간을 벌어 줍니다.</span>
           <span class="stats"><span>건설 비용 <b>90 금화</b></span><span>초당 공격 <b class="rate">1.35회</b></span></span>
-          <span class="lamp-action">등불 옮기기</span></span>
+          <span class="lamp-action">반딧불 옮기기</span></span>
+        </button>
+        <button class="tower" type="button" aria-pressed="false" data-time="1.10" aria-label="솟대탑에 반딧불 보내기">
+          <span class="portrait"></span>
+          <span class="sigil"><img src="lantern.svg?v=041" loading="lazy" width="35" height="45" alt=""></span>
+          <span class="tower-body"><span class="role">연쇄 번개 · 공방 해금</span>
+          <b>솟대탑</b><span class="description">최대 세 마리에게 번개가 이어집니다. 쌍솟대로 진화하면 한 번에 다섯 마리까지 타격합니다.</span>
+          <span class="stats"><span>건설 비용 <b>130 금화</b></span><span>초당 공격 <b class="rate">0.91회</b></span></span>
+          <span class="lamp-action">반딧불 옮기기</span></span>
         </button>
       </div>
       <span class="sr" id="lamp-event" role="status"></span>
@@ -100,13 +108,13 @@
       <h2 id="screens-title"><i></i>게임 화면<i></i></h2>
       <div class="gallery">
         <button class="screen" type="button" aria-haspopup="dialog" aria-label="현재 게임 화면 확대">
-          <img width="1440" height="900" src="assets/placement.webp" loading="lazy" alt="타워가 공격할 수 있는 길 양쪽에 민트색 선이 나타난 모습">
+          <img width="1440" height="900" src="assets/placement.webp?v=041" loading="lazy" alt="포탑가 공격할 수 있는 길 양쪽에 민트색 선이 나타난 모습">
           <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
         </button>
         <div class="caption">
-          <div class="sequence"><span id="number">01</span> / 05</div>
-          <div aria-live="polite" aria-atomic="true"><h3 id="scene-title">첫 타워를 놓을 자리</h3>
-          <p id="scene-text">풀밭 위로 타워를 옮겨 보세요. 길 양쪽에 민트색으로 빛나는 구간이 길수록 적을 오래 공격할 수 있습니다.</p></div>
+          <div class="sequence"><span id="number">01</span> / <span id="total">08</span></div>
+          <div aria-live="polite" aria-atomic="true"><h3 id="scene-title">첫 포탑를 놓을 자리</h3>
+          <p id="scene-text">풀밭 위로 포탑를 옮겨 보세요. 길 양쪽에 민트색으로 빛나는 구간이 길수록 적을 오래 공격할 수 있습니다.</p></div>
           <div class="gallery-controls"><button type="button" class="prev round" aria-label="이전 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
             <div class="dots" role="group" aria-label="게임 화면 선택"></div>
             <button type="button" class="next round" aria-label="다음 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
@@ -119,19 +127,21 @@
       <h2 id="guide-title"><i></i>조작법<i></i></h2>
       <p class="lead">첫 판은 연노탑과 화포탑을 하나씩 짓고 <strong>Space</strong>를 눌러 시작해 보세요.</p>
       <dl>
-        <div><dt>타워 선택</dt><dd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></dd></div>
-        <div><dt>등불 이동</dt><dd><kbd>타워 클릭</kbd></dd></div>
+        <div><dt>포탑 선택</dt><dd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></dd></div>
+        <div><dt>반딧불 이동</dt><dd><kbd>포탑 클릭</kbd></dd></div>
         <div><dt>배치 및 준비 중 이동</dt><dd><kbd>드래그</kbd></dd></div>
         <div><dt>공격 우선순위 변경</dt><dd><kbd>T</kbd></dd></div>
         <div><dt>미세 조정 후 배치</dt><dd><kbd>방향키</kbd><span>+</span><kbd>Enter</kbd></dd></div>
-        <div><dt>선택한 타워 강화</dt><dd><kbd>U</kbd></dd></div>
+        <div><dt>선택한 포탑 강화</dt><dd><kbd>U</kbd></dd></div>
+        <div><dt>축복 다시 뽑기 · 판당 1회</dt><dd><kbd>R</kbd></dd></div>
+        <div><dt>산신의 내기 · 6웨이브 전</dt><dd><kbd>G</kbd></dd></div>
         <div><dt>다음 웨이브</dt><dd><kbd>Space</kbd></dd></div>
         <div><dt>배속 전환 / 일시정지</dt><dd><kbd>Tab</kbd><span>/</span><kbd>P</kbd></dd></div>
       </dl>
       <div class="install">
-        <img src="lantern.svg" alt="" width="44" height="55">
-        <h3>협곡의 등불을 밝혀 보세요</h3>
-        <p>ZIP 파일의 압축을 풀고 <b>FireflyPass.exe</b>를 실행하세요.</p>
+        <img src="lantern.svg?v=041" alt="" width="44" height="55">
+        <h3>반딧불과 함께 협곡을 지키세요</h3>
+        <p>ZIP 전체를 풀고 <b>FireflyPass.exe</b>를 실행하세요.<br><b>FireflyPass.pck</b>는 실행 파일과 같은 폴더에 두세요.</p>
         <a class="btn primary" href="https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Windows 다운로드</a>
         <small>Windows 64비트용 테스트 버전입니다. 코드 서명이 없어 Windows에서 확인 창이 표시될 수 있습니다.</small>
       </div>
@@ -142,7 +152,7 @@
 <dialog id="media" aria-label="플레이 영상 및 게임 화면">
   <div class="viewer">
     <div class="viewer-bar"><span id="media-title"></span><button class="round close" type="button" aria-label="닫기" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
-    <video hidden controls playsinline preload="none" poster="assets/impact.webp" aria-label="타워를 배치하고 등불을 이동하는 게임 플레이 영상"><source src="assets/gameplay.mp4" type="video/mp4"><track kind="captions" src="assets/korean.vtt" srclang="ko" label="한국어"></video>
+    <video hidden controls playsinline preload="none" poster="assets/impact.webp?v=041" aria-label="포탑를 배치하고 반딧불을 이동하는 게임 플레이 영상"><source src="assets/gameplay.mp4?v=041" type="video/mp4"><track kind="captions" src="assets/korean.vtt?v=041" srclang="ko" label="한국어"></video>
     <img hidden class="large" alt="">
     <div class="viewer-arrows"><button type="button" class="prev round" aria-label="이전 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
       <button type="button" class="next round" aria-label="다음 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>

@@ -45,19 +45,23 @@ function illuminate(active) {
     tower.setAttribute('aria-pressed', String(lit));
     const speed = (lit ? 1.7 : 1) / Number(tower.dataset.time);
     tower.querySelector('.rate').textContent = speed.toFixed(2)+'회';
-    tower.querySelector('.lamp-action').textContent = lit ? '등불 켜짐' : '등불 옮기기';
+    tower.querySelector('.lamp-action').textContent = lit ? '반딧불 머무는 중' : '반딧불 옮기기';
   }
-  $('#lamp-event').textContent = active.querySelector('.tower-body > b').textContent+'에 등불이 켜졌습니다. 초당 '+active.querySelector('.rate').textContent+' 공격합니다.';
+  $('#lamp-event').textContent = active.querySelector('.tower-body > b').textContent+'에 반딧불이 머뭅니다. 초당 '+active.querySelector('.rate').textContent+' 공격합니다.';
 }
 towers.forEach(tower => tower.addEventListener('click', () => illuminate(tower)));
 
 const slides = [
-  ['placement', '첫 타워를 놓을 자리', '풀밭 위로 타워를 옮겨 보세요. 길 양쪽에 민트색으로 빛나는 구간이 길수록 적을 오래 공격할 수 있습니다.', '굽이 안쪽 연노탑과 사거리 표시'],
-  ['upgrade', '타워마다 다른 목표', '앞장서는 적부터 노릴지, 체력이 높은 적에 집중할지 정하세요. 전투 중에도 T 키로 조준 순서를 바꿀 수 있습니다.', '불여우가 달려오는 길과 연노탑의 조준 설정'],
-  ['impact', '한 발에 여러 마리', '서리탑으로 적을 늦추고 화포탑에 등불을 켜 보세요. 모여 있는 적들에게 포탄 한 발로 피해를 줄 수 있습니다.', '화포탑의 범위 폭발과 여러 적의 피해 표시'],
-  ['boss', '대장 도깨비의 등장', '마지막 웨이브에는 대장 도깨비가 나타납니다. 사원에 한 번만 닿아도 방어에 실패하니 미리 화력을 모아 두세요.', '대장 도깨비가 등장하는 마지막 웨이브'],
-  ['fight', '마지막 굽이까지', '적이 타워의 사거리를 벗어나면 다음 타워를 클릭하세요. 등불을 옮겨 남은 적을 끝까지 쫓아갑니다.', '마지막 웨이브에서 등불을 옮기며 싸우는 모습']
+  ['placement','첫 포탑을 놓을 자리','풀밭에 포탑을 놓기 전에 길 양쪽의 민트색 표시를 살펴보세요. 굽이 안쪽은 한 포탑으로 두 구간을 노릴 수 있습니다.','굽이 안쪽의 연노탑과 사거리 표시'],
+  ['lightning','솟대 끝에서 번지는 번개','반딧가루 12개를 모아 공방에서 솟대탑을 해금하세요. 불꽃이 가장 가까운 적에게 이어지니 무리가 몰려올 때 강합니다.','솟대탑에서 먹구름 세 마리로 이어지는 번개'],
+  ['blessing','까치가 가져온 선물','웨이브를 막을 때마다 다음 전투에 쓸 축복을 고릅니다. 원하는 카드가 없다면 한 판에 한 번 R 키로 다시 뽑을 수 있습니다.','공격, 방어, 행운 축복과 다시 뽑기 버튼'],
+  ['impact','발사와 명중의 순간','화포가 포신을 뒤로 밀며 불을 뿜습니다. 포탄이 터지면 폭발 중심에서 멀어지는 방향으로 적이 휘청입니다.','화포가 터져 여러 적이 동시에 맞은 장면'],
+  ['challenge','산신의 내기','5웨이브를 마치면 산신이 내기를 제안합니다. 다음 웨이브의 적 체력이 50% 늘어나는 대신 한 마리도 흘리지 않으면 반딧가루 6개를 더 받습니다.','6웨이브 시작 전 선택할 수 있는 산신의 내기'],
+  ['king','도깨비왕의 마지막 습격','10웨이브의 도깨비왕은 체력이 절반이 되면 45% 빨라집니다. 포탑의 조준을 강한 적으로 바꾸고 반딧불을 옮겨 집중 공격하세요.','체력이 절반이 되어 격노한 도깨비왕'],
+  ['relics','다음 판에 가져갈 유물','보스에게 강한 범의 발톱, 사원을 보호하는 해태상, 금화를 더 주는 복주머니. 한 번에 하나씩 장착하고 무료로 교체하세요.','세 가지 유물 중 복주머니를 장착한 화면'],
+  ['forge','포탑 공방','방어에 성공하면 반딧가루가 쌓입니다. 주력 포탑을 세 단계까지 영구 강화하거나 연쇄 번개를 쓰는 솟대탑을 구매하세요.','포탑 네 종류의 강화 단계와 구매 비용']
 ];
+$('#total').textContent = String(slides.length).padStart(2,'0');
 const viewer = $('#media');
 const video = $('video');
 const large = $('.large');
@@ -66,7 +70,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp';
+  image.src = 'assets/'+file+'.webp?v=041';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -75,7 +79,7 @@ function select(index) {
   if (viewer.open && video.hidden) {
     large.src = image.src;
     large.alt = alt;
-    $('#media-title').textContent = (current+1)+' / 5　'+title;
+    $('#media-title').textContent = (current+1)+' / '+slides.length+'　'+title;
   }
 }
 slides.forEach((slide,i) => {
@@ -93,7 +97,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 · 실제 플레이 영상';
+    $('#media-title').textContent = '반딧불 협곡 v0.4.1 · 3웨이브와 5웨이브 전투';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
