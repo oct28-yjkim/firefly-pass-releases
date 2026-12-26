@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=080';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=090';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -61,9 +61,9 @@ function illuminate(active) {
 towers.forEach(tower => tower.addEventListener('click', () => illuminate(tower)));
 
 const slides = [
-  ['placement','첫 포탑을 놓을 자리','풀밭에 포탑을 놓기 전에 길 양쪽의 민트색 표시를 살펴보세요. 굽이 안쪽은 한 포탑으로 두 구간을 노릴 수 있습니다.','굽이 안쪽의 연노탑과 사거리 표시'],
+  ['blessing','네 장 중 한 장','1~9웨이브를 막으면 축복 세 장과 전술 한 장이 나옵니다. 속사 진형을 고르면 다음 웨이브에만 공격 속도가 32% 오르고 사거리가 25 줄어듭니다.','공격, 방어, 행운 축복과 다음 웨이브에만 적용되는 속사 진형 전술'],
   ['lightning','솟대 끝에서 번지는 번개','반딧가루 12개를 모아 공방에서 솟대탑을 해금하세요. 불꽃이 가장 가까운 적에게 이어지니 무리가 몰려올 때 강합니다.','솟대탑에서 먹구름 세 마리로 이어지는 번개'],
-  ['blessing','까치가 가져온 선물','웨이브를 막을 때마다 다음 전투에 쓸 축복을 고릅니다. 원하는 카드가 없다면 한 판에 한 번 R 키로 다시 뽑을 수 있습니다.','공격, 방어, 행운 축복과 다시 뽑기 버튼'],
+  ['placement','첫 포탑을 놓을 자리','시작 금화 200으로 연노탑과 화포탑을 지으세요. 협곡 첫 웨이브를 모두 막으면 서리탑을 살 수 있는 90금화가 모입니다.','굽이 안쪽의 연노탑과 사거리 표시'],
   ['impact','발사와 명중의 순간','화포가 포신을 뒤로 밀며 불을 뿜습니다. 포탄이 터지면 폭발 중심에서 멀어지는 방향으로 적이 휘청입니다.','화포가 터져 여러 적이 동시에 맞은 장면'],
   ['challenge','산신의 내기','5웨이브를 마치면 산신이 내기를 제안합니다. 다음 웨이브의 적 체력이 50% 늘어나는 대신 한 마리도 흘리지 않으면 반딧가루 6개를 더 받습니다.','6웨이브 시작 전 선택할 수 있는 산신의 내기'],
   ['king','도깨비왕의 마지막 습격','첫 세 전장의 10웨이브에 나타나는 도깨비왕은 체력이 절반이 되면 45% 빨라집니다. 포탑의 조준을 강한 적으로 바꾸고 반딧불을 옮겨 집중 공격하세요.','체력이 절반이 되어 격노한 도깨비왕'],
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=080';
+  image.src = 'assets/'+file+'.webp?v=090';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -107,7 +107,7 @@ function viewRegion(index) {
   const card = regions[regionIndex];
   const name = card ? card.querySelector('b').textContent : '스테이지 선택';
   const image = card?.querySelector('img');
-  large.src = image?.src ?? 'assets/stages.webp?v=080';
+  large.src = image?.src ?? 'assets/stages.webp?v=090';
   large.alt = card?.dataset.name ? name+' 적 도감. '+card.nextElementSibling.textContent : image?.alt ?? '전장 여섯 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
   $('#media-title').textContent = name;
   video.hidden = true;
@@ -128,7 +128,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.8.0 · 새 전장 세 곳과 보스전';
+    $('#media-title').textContent = '반딧불 협곡 v0.9.0 · 축복과 전술, 세 전장의 보스전';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
