@@ -4,9 +4,16 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.4.1 전투 연출
+## v0.5.0 수호 반디
 
-불여우는 꼬리를 흔들며 달리고 무거운 적은 발걸음마다 흙먼지를 일으킵니다. 포탑마다 발사와 반동이 다르고, 적은 공격을 받은 방향에 따라 휘청입니다. [실제 게임 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=041)에서 확인해 보세요.
+- 포탑에 머무는 반디가 공격 속도를 70% 높입니다. 매 판 빛 50으로 시작하며 동행 포탑이 한 번 공격할 때마다 빛 8을 모읍니다.
+- **빛 잇기** — 두 번 공격한 뒤 다른 포탑을 가리키면 연결선과 맞을 적이 표시됩니다. 클릭하면 두 포탑 사이의 적을 공격하고 빛을 최대 25 더 얻습니다. 재사용 시간은 2초입니다.
+- **반딧불 군무** — 빛 100에 도달하면 전투 중 F 키나 왼쪽 위 반디 버튼을 누르세요. 4초 동안 모든 적에게 매초 피해를 주고 일반 적은 40%, 보스는 20% 늦춥니다.
+- 전투 준비 중 F 키로 반디 도감을 열 수 있습니다. 결과 화면에서 빛 잇기와 군무를 몇 번 사용했는지 확인하세요.
+
+첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
+
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=050) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=050)
 
 ## 처음 플레이할 때
 
@@ -26,6 +33,8 @@
 | 방향키 / Shift + 방향키 / Enter | 1픽셀 / 8픽셀씩 배치 위치 조정 후 확정 |
 | 타워 드래그 | 전투 준비 중 무료 이동 |
 | T / U | 선택한 타워의 공격 우선순위 변경 / 강화 및 진화 |
+| 포탑 클릭 | 반디 이동, 준비된 빛 잇기 발동 |
+| F / 왼쪽 위 반디 버튼 | 준비 중 반디 도감, 전투 중 반딧불 군무 |
 | B / R | 이번 판의 축복 보기 / 축복 다시 뽑기 1회 |
 | G | 6웨이브 시작 전 산신의 내기 수락 또는 취소 |
 | Space / Tab / P | 다음 웨이브 / 배속 전환 / 일시정지 |
