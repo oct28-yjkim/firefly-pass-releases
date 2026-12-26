@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=060';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=070';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=060';
+  image.src = 'assets/'+file+'.webp?v=070';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -100,15 +100,15 @@ slides.forEach((slide,i) => {
 select(0);
 $$('.prev,.next').forEach(button => button.addEventListener('click', () =>
   stepImage((button.classList.contains('next') ? 1 : -1))));
-const regions = $$('.region');
+const regions = [...$$('.region'),...$$('.foe')];
 let regionIndex = null;
 function viewRegion(index) {
   regionIndex = (index+regions.length+1) % (regions.length+1);
   const card = regions[regionIndex];
   const name = card ? card.querySelector('b').textContent : '스테이지 선택';
   const image = card?.querySelector('img');
-  large.src = image?.src ?? 'assets/stages.webp?v=060';
-  large.alt = image?.alt ?? '전장 세 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
+  large.src = image?.src ?? 'assets/stages.webp?v=070';
+  large.alt = card?.dataset.name ? name+' 적 도감. '+card.nextElementSibling.textContent : image?.alt ?? '전장 세 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
   $('#media-title').textContent = name;
   video.hidden = true;
   large.hidden = false;
@@ -128,7 +128,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.6.0 · 세 전장의 전투';
+    $('#media-title').textContent = '반딧불 협곡 v0.7.0 · 전장별 몬스터와 전투';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
