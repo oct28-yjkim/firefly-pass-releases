@@ -4,7 +4,31 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.8.0 여섯 전장, 60개 웨이브
+## v0.9.0 전술과 금화
+
+### 네 장 중 한 장을 고르세요
+
+1~9웨이브를 막을 때마다 기존 공격·방어·행운 축복 옆에 **전술** 한 장이 나옵니다. 전술은 다음 한 웨이브에만 적용되고 계열 보너스에 포함되지 않습니다. 숫자 1~4로 선택하고 한 판에 한 번 R 키로 다시 뽑으세요.
+
+| 전술 | 이점 | 부담 |
+| --- | --- | --- |
+| 속사 진형 | 포탑 공격 속도 +32% | 사거리 −25 |
+| 매의 시선 | 사거리 +55 | 포탑 공격력 −10% |
+| 배수진 | 포탑 공격력 +25% | 일반 적이 사원에 주는 피해 2배 |
+| 서리 장막 | 모든 적 이동 속도 −25% | 처치당 금화 −1 |
+
+처음에는 공격 축복을 두 장 골라 보세요. 행운으로 금화를 모은 뒤에는 다시 공격이나 방어에 투자하고, 보스가 나오는 5·10웨이브 직전에는 네 번째 전술의 이점과 부담을 살펴보세요.
+
+### 전장과 보상 조정
+
+- 시작 금화는 200으로 유지했습니다. 1~9웨이브 방어 보상은 65에서 50으로 낮췄고, 적 처치 보상도 줄였습니다. 첫 전장에서 연노탑과 화포탑을 지은 뒤 첫 웨이브를 모두 막으면 서리탑 가격인 90금화가 남습니다.
+- 여섯 전장의 중후반 적과 5·10웨이브 보스를 강화했습니다. 보유 금화에 따라 적의 능력치가 바뀌지는 않습니다.
+- 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
+- 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
+
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [전술과 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=090)
+
+## 여섯 전장, 60개 웨이브
 
 **게임 시작**에서 4, 5, 6 키를 누르거나 전장 카드를 골라 바로 출발하세요. 새 전장에서는 5, 10웨이브에 전용 보스가 등장합니다.
 
@@ -14,7 +38,7 @@
 
 적 도감에서 11종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=080) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=080) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=080)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=090) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=090) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=090)
 
 ## 기존 전장의 몬스터
 
@@ -29,7 +53,7 @@
 - 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 다음 전장으로 바로 이동할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=080)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=090)
 
 ## 수호 반디
 
@@ -40,14 +64,14 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=080) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=080)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=090) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=090)
 
 ## 처음 플레이할 때
 
 1. `FireflyPass-Windows.zip`을 내려받아 **압축을 모두 풀어** `FireflyPass.exe`와 `FireflyPass.pck`를 같은 폴더에 두세요. EXE를 실행하고 메인 화면에서 **게임 시작**을 누른 뒤 원하는 스테이지를 고르세요.
 2. 메인 화면의 **도감**에서 포탑 4종과 진화 8종, 적의 특징을 확인할 수 있습니다. 전투에서는 타워 카드를 빈터로 끌어 놓으세요. 길 가장자리에 빛이 들어오는 구간이 공격 범위입니다.
 3. **Space**로 첫 웨이브를 시작하세요. 전투 중 타워를 클릭하면 반딧불이 옮겨 가고 그 타워의 공격 속도가 기본 70% 증가합니다.
-4. 1~9웨이브를 마칠 때마다 공격·방어·행운 중 축복 하나를 고르세요. 같은 계열을 두 번 선택할 때마다 추가 효과가 생깁니다. 포탑은 3단계에서 두 가지 형태 중 하나로 무료 진화할 수 있습니다.
+4. 1~9웨이브를 마칠 때마다 공격·방어·행운 축복과 전술 중 한 장을 고르세요. 같은 계열 축복을 두 번 선택할 때마다 추가 효과가 생깁니다. 포탑은 3단계에서 두 가지 형태 중 하나로 무료 진화할 수 있습니다.
 5. 6웨이브 전에 **산신의 내기**를 선택하면 그 웨이브의 적 체력이 50% 늘어납니다. 한 마리도 통과시키지 않으면 반딧가루 6개를 추가로 얻습니다.
 
 ## 다음 판을 위한 준비
@@ -63,7 +87,8 @@
 | T / U | 선택한 타워의 공격 우선순위 변경 / 강화 및 진화 |
 | 포탑 클릭 | 반디 이동, 준비된 빛 잇기 발동 |
 | F / 왼쪽 위 반디 버튼 | 준비 중 반디 도감, 전투 중 반딧불 군무 |
-| B / R | 이번 판의 축복 보기 / 축복 다시 뽑기 1회 |
+| 선택 화면에서 1~4 | 공격 · 방어 · 행운 · 전술 중 한 장 선택 |
+| B / R | 이번 판의 축복과 전술 보기 / 카드 다시 뽑기 1회 |
 | G | 6웨이브 시작 전 산신의 내기 수락 또는 취소 |
 | Space / Tab / P | 다음 웨이브 / 배속 전환 / 일시정지 |
 
