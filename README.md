@@ -2,7 +2,7 @@
 
 반딧불이 떠다니는 숲길에서 도깨비를 막고 사원의 등불을 지키는 싱글플레이 타워 디펜스입니다. 세 가지 타워를 조합해 다섯 번의 습격을 막아 보세요.
 
-**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
+**[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
 ## 처음 플레이할 때
 
