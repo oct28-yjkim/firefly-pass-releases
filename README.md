@@ -1,10 +1,19 @@
 # 반딧불 협곡 · Firefly Pass
 
-반딧불을 포탑 사이로 옮기며 열 번의 습격에서 사원을 지키는 한국 설화 타워 디펜스입니다. 5웨이브의 대장 도깨비와 10웨이브의 도깨비왕을 막아 보세요.
+반딧불을 포탑 사이로 옮기며 세 전장의 사원을 지키는 한국 설화 타워 디펜스입니다. 5웨이브의 대장 도깨비와 10웨이브의 도깨비왕을 막아 보세요.
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.5.0 수호 반디
+## v0.6.0 달빛 대숲과 눈꽃 고개
+
+- **게임 시작**에서 전장 카드를 클릭하거나 1, 2, 3 키를 누르세요. 첫 실행부터 세 곳 모두 열려 있습니다.
+- **반딧불 협곡**은 기존의 입문 전장입니다. **달빛 대숲**에서는 불여우 떼를 늦추고, **눈꽃 고개**에서는 나란히 뻗은 길 사이에 포탑을 배치해 바위귀를 막으세요.
+- 전장마다 10개씩 총 30개 웨이브가 있습니다. 앞의 두 전장을 완주하면 결과 화면에서 다음 전장으로 바로 이동할 수 있습니다.
+- 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 이전 기록은 반딧불 협곡으로 이어지며 반딧가루, 포탑 강화와 유물은 모든 전장에서 공유합니다.
+
+[세 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=060)
+
+## 수호 반디
 
 - 포탑에 머무는 반디가 공격 속도를 70% 높입니다. 매 판 빛 50으로 시작하며 동행 포탑이 한 번 공격할 때마다 빛 8을 모읍니다.
 - **빛 잇기** — 두 번 공격한 뒤 다른 포탑을 가리키면 연결선과 맞을 적이 표시됩니다. 클릭하면 두 포탑 사이의 적을 공격하고 빛을 최대 25 더 얻습니다. 재사용 시간은 2초입니다.
@@ -13,12 +22,12 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=050) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=050)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=060) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=060)
 
 ## 처음 플레이할 때
 
-1. `FireflyPass-Windows.zip`을 내려받아 **압축을 모두 풀어** `FireflyPass.exe`와 `FireflyPass.pck`를 같은 폴더에 두세요. EXE를 실행하고 메인 화면에서 **게임 시작**을 선택하세요.
-2. 메인 화면의 **도감**에서 포탑 4종과 진화 8종, 적의 특징을 확인할 수 있습니다. 전투에서는 타워 카드를 풀밭으로 끌어 놓으세요. 길 가장자리에 빛이 들어오는 구간이 공격 범위입니다.
+1. `FireflyPass-Windows.zip`을 내려받아 **압축을 모두 풀어** `FireflyPass.exe`와 `FireflyPass.pck`를 같은 폴더에 두세요. EXE를 실행하고 메인 화면에서 **게임 시작**을 누른 뒤 원하는 스테이지를 고르세요.
+2. 메인 화면의 **도감**에서 포탑 4종과 진화 8종, 적의 특징을 확인할 수 있습니다. 전투에서는 타워 카드를 빈터로 끌어 놓으세요. 길 가장자리에 빛이 들어오는 구간이 공격 범위입니다.
 3. **Space**로 첫 웨이브를 시작하세요. 전투 중 타워를 클릭하면 반딧불이 옮겨 가고 그 타워의 공격 속도가 기본 70% 증가합니다.
 4. 1~9웨이브를 마칠 때마다 공격·방어·행운 중 축복 하나를 고르세요. 같은 계열을 두 번 선택할 때마다 추가 효과가 생깁니다. 포탑은 3단계에서 두 가지 형태 중 하나로 무료 진화할 수 있습니다.
 5. 6웨이브 전에 **산신의 내기**를 선택하면 그 웨이브의 적 체력이 50% 늘어납니다. 한 마리도 통과시키지 않으면 반딧가루 6개를 추가로 얻습니다.
@@ -29,7 +38,8 @@
 
 | 조작 | 기능 |
 | --- | --- |
-| 1 · 2 · 3 · 4 | 연노탑 · 화포탑 · 서리탑 · 솟대탑 선택 |
+| 스테이지 선택 화면에서 1 · 2 · 3 | 해당 전장으로 출발 |
+| 전투 화면에서 1 · 2 · 3 · 4 | 연노탑 · 화포탑 · 서리탑 · 솟대탑 선택 |
 | 방향키 / Shift + 방향키 / Enter | 1픽셀 / 8픽셀씩 배치 위치 조정 후 확정 |
 | 타워 드래그 | 전투 준비 중 무료 이동 |
 | T / U | 선택한 타워의 공격 우선순위 변경 / 강화 및 진화 |
