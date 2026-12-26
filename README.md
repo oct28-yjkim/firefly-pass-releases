@@ -4,14 +4,26 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.6.0 달빛 대숲과 눈꽃 고개
+## v0.7.0 전장마다 새로운 몬스터가 찾아옵니다
+
+세 전장에 전용 몬스터를 한 종씩 추가했습니다. 각 전장의 2웨이브에서 처음 만나며 5웨이브와 10웨이브에는 보스와 함께 등장합니다.
+
+- **반딧불 협곡 · 꽃비나방**은 주변의 일반 적을 회복시킵니다. 나방과 보스는 회복 대상에서 제외됩니다. 화포탑으로 무리를 함께 노리세요.
+- **달빛 대숲 · 댓잎족제비**는 4초마다 1초간 두 배 속도로 돌진합니다. 서리탑이나 반딧불 군무로 돌진을 끊을 수 있습니다.
+- **눈꽃 고개 · 빙갑거북**은 포탑 공격을 처음 세 번까지 절반씩 막습니다. 빛 잇기나 반딧불 군무로 갑옷을 한 번에 깨세요.
+
+스테이지 선택 화면에서 전용 몬스터와 공략을 미리 볼 수 있습니다. 메인 화면이나 일시정지 메뉴의 **도감 → 적 도감**에서 총 8종의 능력과 출현 웨이브를 확인하세요. 기존 공방 강화와 전장 기록은 유지됩니다.
+
+[꽃비나방 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-5.webp?v=070) · [댓잎족제비 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-6.webp?v=070) · [빙갑거북 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-7.webp?v=070)
+
+## 스테이지 선택
 
 - **게임 시작**에서 전장 카드를 클릭하거나 1, 2, 3 키를 누르세요. 첫 실행부터 세 곳 모두 열려 있습니다.
 - **반딧불 협곡**은 기존의 입문 전장입니다. **달빛 대숲**에서는 불여우 떼를 늦추고, **눈꽃 고개**에서는 나란히 뻗은 길 사이에 포탑을 배치해 바위귀를 막으세요.
 - 전장마다 10개씩 총 30개 웨이브가 있습니다. 앞의 두 전장을 완주하면 결과 화면에서 다음 전장으로 바로 이동할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 이전 기록은 반딧불 협곡으로 이어지며 반딧가루, 포탑 강화와 유물은 모든 전장에서 공유합니다.
 
-[세 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=060)
+[세 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=070)
 
 ## 수호 반디
 
@@ -22,7 +34,7 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=060) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=060)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=070) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=070)
 
 ## 처음 플레이할 때
 
