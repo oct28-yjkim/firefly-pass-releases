@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=050';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=060';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=050';
+  image.src = 'assets/'+file+'.webp?v=060';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -99,14 +99,36 @@ slides.forEach((slide,i) => {
 });
 select(0);
 $$('.prev,.next').forEach(button => button.addEventListener('click', () =>
-  select(current+(button.classList.contains('next') ? 1 : -1))));
+  stepImage((button.classList.contains('next') ? 1 : -1))));
+const regions = $$('.region');
+let regionIndex = null;
+function viewRegion(index) {
+  regionIndex = (index+regions.length+1) % (regions.length+1);
+  const card = regions[regionIndex];
+  const name = card ? card.querySelector('b').textContent : '스테이지 선택';
+  const image = card?.querySelector('img');
+  large.src = image?.src ?? 'assets/stages.webp?v=060';
+  large.alt = image?.alt ?? '전장 세 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
+  $('#media-title').textContent = name;
+  video.hidden = true;
+  large.hidden = false;
+  $('.viewer-arrows').hidden = false;
+  if (!viewer.open) viewer.showModal();
+}
+regions.forEach((item,i) => item.addEventListener('click',()=>viewRegion(i)));
+$('.picker-demo').addEventListener('click',()=>viewRegion(regions.length));
+function stepImage(delta) {
+  if (viewer.open && regionIndex !== null) viewRegion(regionIndex+delta);
+  else select(current+delta);
+}
 function showMedia(movie) {
+  regionIndex = null;
   video.hidden = !movie;
   large.hidden = movie;
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.5.0 · 3웨이브와 5웨이브 전투';
+    $('#media-title').textContent = '반딧불 협곡 v0.6.0 · 세 전장의 전투';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
@@ -115,6 +137,7 @@ $('.screen').addEventListener('click', () => showMedia(false));
 function closeMedia() {
   video.pause();
   if (video.readyState) video.currentTime = 0;
+  regionIndex = null;
   viewer.close();
 }
 $('.close').addEventListener('click', closeMedia);
@@ -124,7 +147,7 @@ document.addEventListener('keydown',event => {
   if (viewer.open ? !video.hidden : !event.target.closest('.gallery')) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
-    select(current + (event.key === 'ArrowRight' ? 1 : -1));
+    stepImage((event.key === 'ArrowRight' ? 1 : -1));
   }
 });
 for (const target of [large,$('.screen')]) {
@@ -134,7 +157,7 @@ for (const target of [large,$('.screen')]) {
     if (!start) return;
     const dx = event.changedTouches[0].clientX - start.clientX;
     const dy = event.changedTouches[0].clientY - start.clientY;
-    if (Math.abs(dx) > Math.max(45,Math.abs(dy)*1.5)) select(current + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > Math.max(45,Math.abs(dy)*1.5)) stepImage((dx < 0 ? 1 : -1));
     start = null;
   },{passive:true});
 }
