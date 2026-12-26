@@ -4,7 +4,24 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.9.0 전술과 금화
+## v0.10.0 세 가지 보물
+
+메인 화면에서 **보물 · 유물 → 보물**을 열고 원하는 보물의 **장착**을 누르세요. 전투 중 적이 나타나면 **E 키**나 왼쪽 위 보물 아이콘으로 발동합니다. 아이콘 옆 마름모 한 개가 사용 한 번을 뜻합니다.
+
+| 보물 | 해금 조건 | 능력 |
+| --- | --- | --- |
+| 서리 방울 | 처음부터 | 발동 순간 길에 있는 일반 적을 3초, 보스를 1.5초 멈춥니다. |
+| 봉황 부채 | 5웨이브 방어 | 5초 동안 모든 포탑의 공격 속도가 50% 증가합니다. |
+| 뇌신의 북 | 8웨이브 방어 | 사원에 가까운 적 최대 5마리에게 낙뢰를 떨어뜨립니다. 일반 적은 최대 체력의 25%, 보스는 6%의 피해를 받습니다. |
+
+- 어느 전장에서든 해금할 수 있습니다. 이전 최고 방어 기록도 인정하며 반딧가루가 들지 않습니다. 새로 얻은 보물은 다음 판부터 장착할 수 있습니다.
+- 유물과 보물 중 한 개만 장착합니다. 기존 유물의 보유 기록과 공방 강화는 유지됩니다.
+- 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
+- 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
+
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0100) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
+
+## 전술과 금화
 
 ### 네 장 중 한 장을 고르세요
 
@@ -26,7 +43,7 @@
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [전술과 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=090)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [보물과 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -38,7 +55,7 @@
 
 적 도감에서 11종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=090) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=090) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=090)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0100) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0100) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0100)
 
 ## 기존 전장의 몬스터
 
@@ -51,9 +68,9 @@
 - **게임 시작**에서 전장 카드를 클릭하거나 숫자 키 1~6 중 하나를 누르세요. 첫 실행부터 여섯 곳 모두 열려 있습니다.
 - **반딧불 협곡**은 기존의 입문 전장입니다. **달빛 대숲**에서는 불여우 떼를 늦추고, **눈꽃 고개**에서는 나란히 뻗은 길 사이에 포탑을 배치해 바위귀를 막으세요.
 - 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 다음 전장으로 바로 이동할 수 있습니다.
-- 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 유물은 모든 전장에서 공유합니다.
+- 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=090)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0100)
 
 ## 수호 반디
 
@@ -64,7 +81,7 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=090) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=090)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0100) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
 
 ## 처음 플레이할 때
 
@@ -76,7 +93,7 @@
 
 ## 다음 판을 위한 준비
 
-메인 화면의 **유물**에서 범의 발톱, 해태상, 복주머니 중 한 가지를 장착하세요. **포탑 공방**에서는 반딧가루 12개로 연쇄 번개를 쏘는 솟대탑을 해금하거나 각 포탑을 영구 강화할 수 있습니다. 반딧가루는 게임을 플레이해서 얻으며, 유물과 강화 기록은 같은 PC에 저장됩니다. 전투 중 이어하기는 지원하지 않습니다.
+메인 화면의 **보물 · 유물 → 유물**에서 범의 발톱, 해태상, 복주머니 중 한 가지를 장착할 수 있습니다. 같은 칸에 보물을 장착하면 기존 유물 효과는 사라집니다. **포탑 공방**에서는 반딧가루 12개로 연쇄 번개를 쏘는 솟대탑을 해금하거나 각 포탑을 영구 강화할 수 있습니다. 반딧가루는 게임을 플레이해서 얻으며, 유물과 강화 기록은 같은 PC에 저장됩니다. 전투 중 이어하기는 지원하지 않습니다.
 
 | 조작 | 기능 |
 | --- | --- |
@@ -86,6 +103,7 @@
 | 타워 드래그 | 전투 준비 중 무료 이동 |
 | T / U | 선택한 타워의 공격 우선순위 변경 / 강화 및 진화 |
 | 포탑 클릭 | 반디 이동, 준비된 빛 잇기 발동 |
+| E / 왼쪽 위 보물 아이콘 | 장착한 보물 발동 |
 | F / 왼쪽 위 반디 버튼 | 준비 중 반디 도감, 전투 중 반딧불 군무 |
 | 선택 화면에서 1~4 | 공격 · 방어 · 행운 · 전술 중 한 장 선택 |
 | B / R | 이번 판의 축복과 전술 보기 / 카드 다시 뽑기 1회 |
