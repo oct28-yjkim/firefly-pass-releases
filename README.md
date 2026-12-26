@@ -4,7 +4,46 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.10.0 세 가지 보물
+## v0.11.0 반딧불 여정
+
+[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0110)
+
+### 월드맵과 별 18개
+
+**게임 시작 → 스테이지 선택**에서 **M**을 눌러 월드맵을 여세요. 반딧불 협곡을 막은 뒤 달빛 대숲과 눈꽃 고개 중 한 곳을, 다음에는 연꽃 나루와 노을 성곽 중 한 곳을 선택하고 불꽃 가마로 향합니다. 전체 전장 화면에서는 여전히 숫자 1~6으로 어느 전장이든 바로 시작할 수 있습니다.
+
+일반 모드에서 완주하면 별 한 개, 사원 체력을 한 번도 잃지 않고 완주하면 별 한 개, 전장별 목표를 달성하고 완주하면 별 한 개를 얻습니다. 보호막으로 전부 막은 피해는 무피해로 인정합니다. 별은 여러 판에 나눠 모을 수 있으며, 이전 완주 기록에는 첫 번째 별을 지급합니다.
+
+| 전장 | 세 번째 별 목표 |
+| --- | --- |
+| 반딧불 협곡 | 빛 잇기 5회 이상 |
+| 달빛 대숲 | 포탑을 판매하지 않고 완주 |
+| 눈꽃 고개 | 서로 다른 종류의 포탑 2종 이상 진화 |
+| 연꽃 나루 | 반딧불 군무 5회 이상 |
+| 노을 성곽 | 보물을 발동하지 않고 완주 |
+| 불꽃 가마 | 산신의 내기 성공 |
+
+### 무한 모드와 최고 기록
+
+스테이지 선택에서 **I**로 일반·무한 모드를 바꾸고 **C**로 이름표를 고르세요. 같은 PC에서 반디, 달토끼, 아기범, 까치 네 이름표의 전장별 최고 기록을 비교합니다. 방어에 성공한 웨이브 수가 같으면 처치 수가 높은 쪽이 앞섭니다. 온라인 순위는 지원하지 않습니다.
+
+네 종류의 기본 포탑이 모두 열리고, 공방 강화와 장비 효과 없이 시작합니다. 10웨이브 이후에도 축복과 전술을 고릅니다. 11웨이브부터 적 체력과 이동 속도가 계속 오르고 5웨이브마다 보스가 돌아옵니다. 10웨이브 방어부터는 방어 금화가 없고 11웨이브부터 처치 금화는 절반입니다. 무한 모드는 반딧가루, 별, 일반 완주 횟수와 보물 해금 기록에 영향을 주지 않습니다.
+
+### 전장 날씨
+
+일반 모드에서는 3·6·8웨이브에 전장마다 다른 순서로 날씨가 바뀝니다. 축복 선택 화면에서 다음 날씨를 미리 확인하세요.
+
+- **안개**가 끼면 반디가 없는 포탑의 사거리가 18 줄어듭니다.
+- **폭우**가 내리면 적이 10% 빨라지고 화포탑의 폭발 반경이 25% 넓어집니다.
+- **폭설**이 내리면 적의 이동 속도가 18%, 포탑의 공격 속도가 12% 감소합니다.
+
+### 히든 보스 달그림자 구미호
+
+일반 모드에서 6웨이브 시작 전에 **G**로 산신의 내기를 수락하세요. 그 웨이브에 적을 한 마리도 통과시키지 않고 10웨이브까지 완주하면 결과 화면에서 구미호와 결투할 수 있습니다. 7초마다 2초간 펼치는 장막은 포탑 피해를 55% 줄입니다. **F**로 반딧불 군무를 쓰면 장막을 무력화합니다.
+
+결투에 이기면 월드맵에 구미호 문양이 남습니다. 패배해도 이미 얻은 별과 완주 기록은 유지되고, 결투에서 금화나 반딧가루가 추가로 지급되지는 않습니다.
+
+## 세 가지 보물
 
 메인 화면에서 **보물 · 유물 → 보물**을 열고 원하는 보물의 **장착**을 누르세요. 전투 중 적이 나타나면 **E 키**나 왼쪽 위 보물 아이콘으로 발동합니다. 아이콘 옆 마름모 한 개가 사용 한 번을 뜻합니다.
 
@@ -19,7 +58,7 @@
 - 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
 - 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
 
-[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0100) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0110) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
 
 ## 전술과 금화
 
@@ -43,7 +82,7 @@
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [보물과 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -53,9 +92,9 @@
 - **5. 노을 성곽 · 금빛 해태** — 위아래 두 길에서 해태가 한 마리씩 나타납니다. 합류점에 포탑을 모으고 조준을 ‘선두’로 바꾸면 사원까지 남은 거리가 짧은 적부터 공격합니다.
 - **6. 불꽃 가마 · 불가사리** — 나선형 길 중앙의 사원을 지키세요. 불씨 세 곳에 지은 포탑은 공격력이 35% 높아집니다. 불가사리의 체력이 절반 이하가 되면 일반 포탑의 피해를 30% 줄이지만 불씨 위 포탑과 반디의 빛은 그대로 통합니다.
 
-적 도감에서 11종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
+적 도감에서 12종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0100) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0100) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0100)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0110) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0110) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0110)
 
 ## 기존 전장의 몬스터
 
@@ -67,10 +106,10 @@
 
 - **게임 시작**에서 전장 카드를 클릭하거나 숫자 키 1~6 중 하나를 누르세요. 첫 실행부터 여섯 곳 모두 열려 있습니다.
 - **반딧불 협곡**은 기존의 입문 전장입니다. **달빛 대숲**에서는 불여우 떼를 늦추고, **눈꽃 고개**에서는 나란히 뻗은 길 사이에 포탑을 배치해 바위귀를 막으세요.
-- 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 다음 전장으로 바로 이동할 수 있습니다.
+- 일반 모드에서는 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 월드맵을 열어 다음 전장을 선택할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0100)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0110)
 
 ## 수호 반디
 
@@ -81,7 +120,7 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0100) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0100)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0110) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
 
 ## 처음 플레이할 때
 
@@ -97,6 +136,7 @@
 
 | 조작 | 기능 |
 | --- | --- |
+| 스테이지 선택 화면에서 M / I / C | 월드맵 / 일반·무한 모드 전환 / 무한 모드 이름표 변경 |
 | 스테이지 선택 화면에서 1~6 | 해당 전장으로 출발 |
 | 전투 화면에서 1 · 2 · 3 · 4 | 연노탑 · 화포탑 · 서리탑 · 솟대탑 선택 |
 | 방향키 / Shift + 방향키 / Enter | 1픽셀 / 8픽셀씩 배치 위치 조정 후 확정 |
