@@ -38,6 +38,15 @@ for (let i=1; i<=29; i++) {
   $('.embers').append(dot);
 }
 
+const lessons = $$('.choices button');
+const abilityImage = $('#ability-image');
+function demonstrate(button) {
+  lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=050';
+  abilityImage.alt = button.dataset.alt;
+}
+lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
+
 const towers = $$('.tower');
 function illuminate(active) {
   for (const tower of towers) {
@@ -70,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=041';
+  image.src = 'assets/'+file+'.webp?v=050';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -97,7 +106,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.4.1 · 3웨이브와 5웨이브 전투';
+    $('#media-title').textContent = '반딧불 협곡 v0.5.0 · 3웨이브와 5웨이브 전투';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
