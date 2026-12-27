@@ -4,9 +4,27 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.11.0 반딧불 여정
+## v0.12.0 신규 포탑과 진화
 
-[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0110)
+### 독초탑과 월광탑
+
+전투 중 **5번**과 **6번** 키로 새 포탑을 선택하세요. 두 종류 모두 첫 판부터 공방 해금 없이 지을 수 있습니다. 3단계까지 강화하면 두 갈래 중 하나로 무료 진화합니다.
+
+| 포탑 | 비용 | 특징 | 진화 |
+| --- | ---: | --- | --- |
+| 5번 독초탑 | 110금화 | 적중 후 3초 동안 매초 공격력의 50%만큼 독 피해를 줍니다. 여러 번 맞으면 독이 쌓이고 사거리를 벗어나도 남습니다. | 꽃비탑은 반경 90 안의 가까운 적 최대 2마리도 중독시킵니다. 맹독탑은 매초 독 피해를 85%로 높입니다. |
+| 6번 월광탑 | 145금화 | 기본 사거리는 270입니다. 체력이 높은 적을 먼저 노리고 2.5초간 표식을 남겨 이후 포탑의 직접 피해를 12% 높입니다. | 보름탑은 표식을 24%로 강화합니다. 월식탑은 보스에게 직접 피해를 60% 더 줍니다. |
+
+- 독초탑을 길 초입에 두고 반디를 옮겨 독을 여러 번 쌓아 보세요. 월광탑은 여러 포탑이 함께 공격할 수 있는 굽이에서 효과적입니다.
+- 표식은 중첩되지 않습니다. 여러 표식이 겹치면 강한 효과가 우선합니다. 독의 지속 피해와 반디의 빛 피해에는 표식 보너스가 적용되지 않습니다.
+- 일반 모드에서는 공방에서 두 포탑을 각각 세 단계까지 강화할 수 있습니다. 무한 모드에서는 여섯 포탑을 모두 기본 성능으로 사용합니다.
+- 기존 강화와 별, 장비, 이 PC의 무한 기록을 유지합니다. 시작 금화와 웨이브 보상은 그대로입니다.
+
+[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0120)
+
+## 반딧불 여정
+
+[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0120) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0120)
 
 ### 월드맵과 별 18개
 
@@ -27,7 +45,7 @@
 
 스테이지 선택에서 **I**로 일반·무한 모드를 바꾸고 **C**로 이름표를 고르세요. 같은 PC에서 반디, 달토끼, 아기범, 까치 네 이름표의 전장별 최고 기록을 비교합니다. 방어에 성공한 웨이브 수가 같으면 처치 수가 높은 쪽이 앞섭니다. 온라인 순위는 지원하지 않습니다.
 
-네 종류의 기본 포탑이 모두 열리고, 공방 강화와 장비 효과 없이 시작합니다. 10웨이브 이후에도 축복과 전술을 고릅니다. 11웨이브부터 적 체력과 이동 속도가 계속 오르고 5웨이브마다 보스가 돌아옵니다. 10웨이브 방어부터는 방어 금화가 없고 11웨이브부터 처치 금화는 절반입니다. 무한 모드는 반딧가루, 별, 일반 완주 횟수와 보물 해금 기록에 영향을 주지 않습니다.
+여섯 종류의 기본 포탑이 모두 열리고, 공방 강화와 장비 효과 없이 시작합니다. 10웨이브 이후에도 축복과 전술을 고릅니다. 11웨이브부터 적 체력과 이동 속도가 계속 오르고 5웨이브마다 보스가 돌아옵니다. 10웨이브 방어부터는 방어 금화가 없고 11웨이브부터 처치 금화는 절반입니다. 무한 모드는 반딧가루, 별, 일반 완주 횟수와 보물 해금 기록에 영향을 주지 않습니다.
 
 ### 전장 날씨
 
@@ -58,7 +76,7 @@
 - 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
 - 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
 
-[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0110) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0120) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0120)
 
 ## 전술과 금화
 
@@ -82,7 +100,7 @@
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0120)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -94,7 +112,7 @@
 
 적 도감에서 12종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0110) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0110) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0110)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0120) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0120) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0120)
 
 ## 기존 전장의 몬스터
 
@@ -109,7 +127,7 @@
 - 일반 모드에서는 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 월드맵을 열어 다음 전장을 선택할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0110)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0120)
 
 ## 수호 반디
 
@@ -120,12 +138,12 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0110) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0110)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0120) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0120)
 
 ## 처음 플레이할 때
 
 1. `FireflyPass-Windows.zip`을 내려받아 **압축을 모두 풀어** `FireflyPass.exe`와 `FireflyPass.pck`를 같은 폴더에 두세요. EXE를 실행하고 메인 화면에서 **게임 시작**을 누른 뒤 원하는 스테이지를 고르세요.
-2. 메인 화면의 **도감**에서 포탑 4종과 진화 8종, 적의 특징을 확인할 수 있습니다. 전투에서는 타워 카드를 빈터로 끌어 놓으세요. 길 가장자리에 빛이 들어오는 구간이 공격 범위입니다.
+2. 메인 화면의 **도감**에서 포탑 6종과 진화 12종, 적의 특징을 확인할 수 있습니다. 전투에서는 타워 카드를 빈터로 끌어 놓으세요. 길 가장자리에 빛이 들어오는 구간이 공격 범위입니다.
 3. **Space**로 첫 웨이브를 시작하세요. 전투 중 타워를 클릭하면 반딧불이 옮겨 가고 그 타워의 공격 속도가 기본 70% 증가합니다.
 4. 1~9웨이브를 마칠 때마다 공격·방어·행운 축복과 전술 중 한 장을 고르세요. 같은 계열 축복을 두 번 선택할 때마다 추가 효과가 생깁니다. 포탑은 3단계에서 두 가지 형태 중 하나로 무료 진화할 수 있습니다.
 5. 6웨이브 전에 **산신의 내기**를 선택하면 그 웨이브의 적 체력이 50% 늘어납니다. 한 마리도 통과시키지 않으면 반딧가루 6개를 추가로 얻습니다.
@@ -138,7 +156,7 @@
 | --- | --- |
 | 스테이지 선택 화면에서 M / I / C | 월드맵 / 일반·무한 모드 전환 / 무한 모드 이름표 변경 |
 | 스테이지 선택 화면에서 1~6 | 해당 전장으로 출발 |
-| 전투 화면에서 1 · 2 · 3 · 4 | 연노탑 · 화포탑 · 서리탑 · 솟대탑 선택 |
+| 전투 화면에서 1~6 | 연노탑 · 화포탑 · 서리탑 · 솟대탑 · 독초탑 · 월광탑 선택 |
 | 방향키 / Shift + 방향키 / Enter | 1픽셀 / 8픽셀씩 배치 위치 조정 후 확정 |
 | 타워 드래그 | 전투 준비 중 무료 이동 |
 | T / U | 선택한 타워의 공격 우선순위 변경 / 강화 및 진화 |
