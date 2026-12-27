@@ -4,7 +4,38 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.14.0 포탑별 강화와 여섯 전장의 새 길
+## v0.15.0 전장과 길 · Routes and terrain
+
+### 여섯 전장, 열두 갈래 길 · Six maps, twelve routes
+
+모든 맵에 두 경로가 있습니다. 웨이브에 따라 한쪽 또는 양쪽에서 적이 옵니다. 반딧불 협곡에서는 2웨이브에 윗길, 3웨이브에 아랫길, 5웨이브에 두 길이 함께 열립니다.
+
+Each map has two routes. Enemies use one or both in each wave. On Firefly Pass, wave 2 takes the upper trail, wave 3 switches to the lower trail, and wave 5 uses both.
+
+시작 전에는 움직이는 화살표와 × 표시로 열린 길과 닫힌 길을 확인하세요. 오른쪽 위의 **이번 길**과 **다음 길**을 보고 준비 중에 포탑을 옮길 수 있습니다. 무한 모드에서는 열 웨이브마다 길 순서가 반복됩니다.
+
+Moving arrows mark active routes. An × marks a closed route. Check the current and next routes in the upper right to reposition towers between waves. Endless mode repeats the ten-wave route pattern.
+
+- **반딧불 협곡 · 이끼와 들꽃이 핀 돌담** — 숲섬 위아래로 갈라진 적이 다시 만납니다. 합류점 안쪽에 연노탑을 놓아 두 길을 지키세요.<br>
+  **Firefly Pass** — Mossy stones and wildflowers line the fork. Place a crossbow tower where the two trails rejoin.
+- **달빛 대숲 · 밧줄 난간을 두른 대나무 다리** — 두 다리가 만나는 곳에 서리탑을 놓으세요. 긴 굽이로 들어가기 전에 족제비의 돌진을 끊을 수 있습니다.<br>
+  **Moonlit Bamboo** — A frost tower where the rope bridges meet can stop a weasel’s dash before the long bend.
+- **눈꽃 고개 · 얼음 결정이 솟은 눈둑** — 비탈을 두 번 돌아온 적이 빙판길과 눈길로 갈라집니다. 두 길 사이에 포탑을 세워 보세요.<br>
+  **Snow Pass** — Ice crystals mark the switchbacks. Cover both paths from the ridge at the last fork.
+- **연꽃 나루 · 연잎과 꽃으로 둘러싸인 물길** — 오른쪽 소용돌이를 지나면 안쪽과 바깥쪽으로 갈라집니다. 적이 몰리는 교차점에 독을 퍼뜨리세요.<br>
+  **Lotus Ferry** — After the first whirlpool, the current splits around the lily pads. Spread poison at the crossing.
+- **노을 성곽 · 등불을 밝힌 돌성벽** — 두 성문에서 온 적은 교차로를 지나 사원 앞에서 합류합니다. 해태 두 마리가 오면 합류점에 화력을 모으세요.<br>
+  **Sunset Fortress** — Follow the lanterns along the battlements. Focus fire on the two haetae where the roads meet.
+- **불꽃 가마 · 용암이 흐르는 현무암** — 양쪽에서 온 적이 사원을 감싸며 돕니다. 불씨 세 곳에 포탑을 놓으면 공격력이 35% 높아집니다.<br>
+  **Ember Kiln** — Two lava-lined paths curl toward the shrine. Towers on the three ember spots deal 35% more damage.
+
+새 길에 맞춰 달빛 대숲과 연꽃 나루, 노을 성곽의 마지막 보스 체력을 높이고 불꽃 가마는 낮췄습니다. 금화 보상과 포탑 비용, 기존 저장 기록은 그대로입니다.
+
+Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, and decreased on Ember Kiln. Gold rewards, tower costs and existing saves are unchanged.
+
+[경로와 전투 화면 비교 · Compare routes and battles](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상 · Watch gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150)
+
+## 포탑별 테크트리 · Tower upgrades
 
 ### 여섯 포탑의 전용 테크트리
 
@@ -21,13 +52,7 @@
 | 독초탑 | 포자 → 전염 | 꽃비탑으로 진화하면 한 발로 최대 다섯 마리를 중독시킵니다. |
 | 월광탑 | 그믐 → 거인 사냥 | 보스에게 주는 직접 피해가 20% 늘고 일반 적에게 주는 피해는 10% 줄어듭니다. |
 
-### 여섯 전장의 새 길
-
-- 반딧불 협곡의 큰 굽이, 달빛 대숲의 지그재그 다리, 눈꽃 고개의 비탈길에서는 한 포탑이 여러 구간을 노릴 자리를 찾아보세요.
-- 연꽃 나루에서는 적이 같은 교차점을 두 번 지납니다. 노을 성곽에서는 두 길이 교차한 뒤 사원 앞에서 합쳐집니다. 불꽃 가마에서는 나선길 안쪽 세 곳에 놓인 불씨를 활용하세요.
-- 웨이브를 시작하기 전에 움직이는 화살표로 진행 방향을 확인할 수 있습니다. 새 길에 맞춰 네 전장의 마지막 보스 체력을 조정했습니다. 금화 보상과 강화 비용, 기존 저장 기록은 유지됩니다.
-
-[포탑별 강화 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [여섯 전장](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
+[포탑별 강화 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [여섯 전장](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150)
 
 ## 포탑과 진화
 
@@ -45,11 +70,11 @@
 - 일반 모드에서는 공방에서 두 포탑을 각각 세 단계까지 강화할 수 있습니다. 무한 모드에서는 여섯 포탑을 모두 기본 성능으로 사용합니다.
 - 기존 강화와 별, 장비, 이 PC의 무한 기록을 유지합니다. 시작 금화와 웨이브 보상은 그대로입니다.
 
-[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0140)
+[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0150)
 
 ## 반딧불 여정
 
-[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0140)
+[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0150)
 
 ### 월드맵과 별 18개
 
@@ -101,7 +126,7 @@
 - 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
 - 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
 
-[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0140) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0150) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150)
 
 ## 전술과 금화
 
@@ -125,7 +150,7 @@
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -133,11 +158,11 @@
 
 - **4. 연꽃 나루 · 이무기** — 오른쪽에서 적이 들어옵니다. 잔잔한 물길 6초와 급류 4초가 반복됩니다. 일반 적은 35%, 이무기는 65% 빨라지니 빛을 모아 두었다가 급류에 맞춰 F 키로 반딧불 군무를 쓰세요.
 - **5. 노을 성곽 · 금빛 해태** — 위아래 두 길에서 해태가 한 마리씩 나타납니다. 합류점에 포탑을 모으고 조준을 ‘선두’로 바꾸면 사원까지 남은 거리가 짧은 적부터 공격합니다.
-- **6. 불꽃 가마 · 불가사리** — 나선형 길 중앙의 사원을 지키세요. 불씨 세 곳에 지은 포탑은 공격력이 35% 높아집니다. 불가사리의 체력이 절반 이하가 되면 일반 포탑의 피해를 30% 줄이지만 불씨 위 포탑과 반디의 빛은 그대로 통합니다.
+- **6. 불꽃 가마 · 불가사리** — 좌우 진입로 사이의 사원을 지키세요. 불씨 세 곳에 지은 포탑은 공격력이 35% 높아집니다. 불가사리의 체력이 절반 이하가 되면 일반 포탑의 피해를 30% 줄이지만 불씨 위 포탑과 반디의 빛은 그대로 통합니다.
 
 적 도감에서 12종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0140) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0140) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0140)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0150) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0150) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0150)
 
 ## 기존 전장의 몬스터
 
@@ -152,7 +177,7 @@
 - 일반 모드에서는 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 월드맵을 열어 다음 전장을 선택할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0140)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0150)
 
 ## 수호 반디
 
@@ -163,7 +188,7 @@
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0140) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0150) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0150)
 
 ## 처음 플레이할 때
 
