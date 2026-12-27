@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0110';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0120';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -68,7 +68,7 @@ const slides = [
   ['challenge','산신의 내기','5웨이브를 마치면 산신이 내기를 제안합니다. 다음 웨이브의 적 체력이 50% 늘어나는 대신 한 마리도 흘리지 않으면 반딧가루 6개를 더 받습니다.','6웨이브 시작 전 선택할 수 있는 산신의 내기'],
   ['king','도깨비왕의 마지막 습격','첫 세 전장의 10웨이브에 나타나는 도깨비왕은 체력이 절반이 되면 45% 빨라집니다. 포탑의 조준을 강한 적으로 바꾸고 반딧불을 옮겨 집중 공격하세요.','체력이 절반이 되어 격노한 도깨비왕'],
   ['relics','다음 판에 가져갈 유물','보스에게 강한 범의 발톱, 사원을 보호하는 해태상, 금화를 더 주는 복주머니. 유물과 보물 중 한 개만 장착할 수 있어요. 교체는 무료입니다.','세 가지 유물 중 복주머니를 장착한 화면'],
-  ['forge','포탑 공방','방어에 성공하면 반딧가루가 쌓입니다. 주력 포탑을 세 단계까지 영구 강화하거나 연쇄 번개를 쓰는 솟대탑을 구매하세요.','포탑 네 종류의 강화 단계와 구매 비용']
+  ['forge','포탑 공방','방어에 성공하면 반딧가루가 쌓입니다. 주력 포탑을 세 단계까지 영구 강화하거나 연쇄 번개를 쓰는 솟대탑을 구매하세요.','포탑 여섯 종류의 강화 단계와 구매 비용']
 ];
 $('#total').textContent = String(slides.length).padStart(2,'0');
 const viewer = $('#media');
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=0110';
+  image.src = 'assets/'+file+'.webp?v=0120';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -100,7 +100,7 @@ slides.forEach((slide,i) => {
 select(0);
 $$('.prev,.next').forEach(button => button.addEventListener('click', () =>
   stepImage((button.classList.contains('next') ? 1 : -1))));
-const regions = [...$$('.region'),...$$('.foe'),...$$('.relic-view'),...$$('.panorama')];
+const regions = [...$$('.region'),...$$('.foe'),...$$('.relic-view'),...$$('.panorama'),...$$('.tower-look')];
 const tabs = $$('.chapter-tabs button');
 tabs.forEach(tab=>tab.addEventListener('click',()=>{
   tabs.forEach(item=>{
@@ -114,7 +114,7 @@ function viewRegion(index) {
   const card = regions[regionIndex];
   const name = card ? card.querySelector('b').textContent : '스테이지 선택';
   const image = card?.querySelector('img');
-  large.src = image?.src ?? 'assets/stages.webp?v=0110';
+  large.src = image?.src ?? 'assets/stages.webp?v=0120';
   large.alt = card?.dataset.name ? name+' 적 도감. '+card.nextElementSibling.textContent : image?.alt ?? '전장 여섯 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
   $('#media-title').textContent = name;
   video.hidden = true;
@@ -135,7 +135,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.11.0 · 반딧불 여정과 구미호 결투';
+    $('#media-title').textContent = '반딧불 협곡 v0.12.0 · 독초와 달빛, 구미호 결투';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
