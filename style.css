@@ -303,3 +303,14 @@ dialog::backdrop{background:#000b12e6;backdrop-filter:blur(8px)}
 #tech .tower-looks{margin-top:32px}
 .tactic strong{display:block;font-weight:600;color:var(--paper);margin-bottom:4px}
 @media(max-width:1060px){.tech-routes{font-size:14px}.tech-routes>div{grid-template-columns:4.3em 1fr}}
+.subtitle{display:block;margin-top:.5em;font:400 .84em/1.5 system-ui,sans-serif;color:#b6cfd0;word-break:normal;text-wrap:pretty}
+.hero-copy .subtitle{font-size:14px}
+.route-mode{margin:23px auto 0;display:flex;justify-content:center;gap:10px}
+.route-mode button{color:#d0e7e6;font-weight:600;border:1px solid #4a7176;border-radius:9px;background:#0b242c;min-width:152px;padding:9px 20px}
+.route-mode button span{display:block;font:500 12px/1.5 system-ui,sans-serif;letter-spacing:.04em}
+.route-mode button:hover{border-color:var(--gold)}
+.route-mode button[aria-pressed=true]{color:#14232a;background:var(--gold);border-color:var(--gold)}
+.route-mode+.region-list{margin-top:26px}
+.regions .region .landscape{aspect-ratio:1.6}
+.regions .tactic .subtitle{font-size:14px;line-height:1.45}
+@media(max-width:420px){.route-mode button{padding:8px;min-width:0;flex:1;font-size:14px}}
