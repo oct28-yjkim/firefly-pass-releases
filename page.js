@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0190';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0200';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=0190';
+  image.src = 'assets/'+file+'.webp?v=0200';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -126,7 +126,7 @@ function viewRegion(index) {
   const card = regions[regionIndex];
   const name = card ? card.querySelector('b').textContent : '스테이지 선택';
   const image = card?.querySelector('img');
-  large.src = image?.src ?? 'assets/stages.webp?v=0190';
+  large.src = image?.src ?? 'assets/stages.webp?v=0200';
   large.alt = card?.dataset.name ? name+' 적 도감. '+card.nextElementSibling.textContent : image?.alt ?? '전장 여섯 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
   $('#media-title').textContent = name;
   video.hidden = true;
@@ -147,7 +147,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.19.0 · 세 개의 봉화와 영구 연구 / Three Beacons and permanent research';
+    $('#media-title').textContent = '반딧불 협곡 v0.20.0 · 포탑 합성 / Tower fusion';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
@@ -195,3 +195,37 @@ async function latest() {
   } catch { /* 현재 확인된 배포 정보는 HTML에도 남겨 둔다. */ }
 }
 latest();
+
+const fusionRecipes = {
+  "0-0": ["쌍룡연노","두 연노의 공격 속도 +12%","Twin Dragons","Both crossbows fire 12% faster."],
+  "0-1": ["불꽃쇠뇌","체력이 가득 찬 적에게 직접 피해 +45%","Firebolt","Deal 45% more direct damage to enemies at full health."],
+  "0-2": ["빙결시","둔화된 적에게 직접 피해 +25%","Frost Arrow","Deal 25% more direct damage to slowed enemies."],
+  "0-3": ["우레시","각 무기의 네 번째 사격마다 피해 +50%","Thunder Arrow","Every fourth shot from each weapon deals 50% more damage."],
+  "0-4": ["가시연노","중독된 적에게 직접 피해 +25%","Thorn Bow","Deal 25% more direct damage to poisoned enemies."],
+  "0-5": ["달빛추적자","표식이 있는 적에게 직접 피해 +30%","Moon Seeker","Deal 30% more direct damage to marked enemies."],
+  "1-1": ["쌍화포","두 화포의 폭발 반경 +20%","Twin Cannons","Both cannons gain 20% more blast radius."],
+  "1-2": ["눈보라포","포탄 폭발에 맞은 적을 0.7초간 둔화","Blizzard Cannon","Cannon blasts slow enemies for 0.7 seconds."],
+  "1-3": ["뇌화포","번개 전이 거리 +45, 포탄 폭발 반경 +12%","Storm Cannon","Add 45 to lightning jump range and 12% to blast radius."],
+  "1-4": ["독무포","폭발 시 포탄 피해의 15%로 매초 중독 3회","Miasma Cannon","Blasts poison enemies for 15% of shell damage each second for three seconds."],
+  "1-5": ["월화포","포탄 폭발에 맞은 적에게 1.5초간 표식","Moonflare","Cannon blasts mark enemies for 1.5 seconds."],
+  "2-2": ["한겨울","두 서리탑의 일반 둔화 시간 +0.6초","Midwinter","Both frost towers extend their normal slow by 0.6 seconds."],
+  "2-3": ["우박벼락","번개에 맞은 모든 적을 0.8초간 둔화","Hailstorm","Lightning slows each enemy it hits for 0.8 seconds."],
+  "2-4": ["서리가시","독초 명중 시 1초간 둔화","Frost Thorn","Poison projectiles slow the target for one second."],
+  "2-5": ["설월","서리 공격에 맞은 적에게 1.5초간 표식","Snow Moon","Frost attacks mark enemies for 1.5 seconds."],
+  "3-3": ["쌍뇌신","두 솟대의 번개가 각각 한 번 더 전이","Twin Thunder","Each chain of lightning jumps once more."],
+  "3-4": ["독벼락","번개 피해의 12%로 매초 중독 3회","Venom Bolt","Lightning poisons each target for 12% of hit damage per second for three seconds."],
+  "3-5": ["달벼락","번개가 닿은 적마다 1.5초간 표식","Moon Bolt","Lightning marks each target for 1.5 seconds."],
+  "4-4": ["만독초","두 독초의 중독 피해 횟수 +1","Nightshade","Both poison towers inflict one extra tick of poison damage."],
+  "4-5": ["월하독","표식이 있는 적에게 중독 피해 +35%","Eclipse","This tower’s poison deals 35% more damage to marked enemies."],
+  "5-5": ["쌍월","두 월광탑의 보스 직접 피해 +25%","Twin Moons","Both moon towers deal 25% more direct damage to bosses."]
+};
+function updateFusion() {
+  const pair = [$('#fusion-main').value, $('#fusion-other').value].sort().join('-');
+  const [name, effect, title, description] = fusionRecipes[pair];
+  $('#fusion-name').textContent = name;
+  $('#fusion-description').textContent = effect;
+  $('#fusion-en').textContent = title;
+  $('#fusion-english').textContent = description;
+}
+for (const select of $$('.fusion-inputs select')) select.addEventListener('change',updateFusion);
+updateFusion();
