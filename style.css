@@ -374,6 +374,15 @@ dialog::backdrop{background:#000b12e6;backdrop-filter:blur(8px)}
 .music-panel audio:focus-visible{outline:2px solid #92fbe1;outline-offset:4px}
 .music-panel strong{color:var(--gold)}
 #effects .chapter-tabs{max-width:650px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cue-bank{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:26px auto 0;max-width:990px}
+.cue-bank button{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 4px;color:var(--paper);line-height:1.35;background:#0d2d37;border:1px solid #43716f;border-radius:12px;font-weight:650}
+.cue-bank button svg{flex:none;width:25px;height:25px;color:#97ecd3}
+.cue-bank small{display:block;color:#acc7cb;font-size:13px;font-weight:450;margin-top:3px;letter-spacing:0}
+.cue-bank button:hover,.cue-bank button[aria-pressed=true]{border-color:var(--gold);background:#173e41}
+.cue-bank button[aria-pressed=true] svg{color:var(--gold);filter:drop-shadow(0 0 7px #ffcd64)}
+#cue-error{color:var(--gold);text-align:center;margin-top:14px}
+@media(max-width:960px){.cue-bank{grid-template-columns:repeat(3,minmax(0,1fr));max-width:510px}}
+@media(max-width:490px){.cue-bank{gap:6px}.cue-bank button{flex-direction:column;gap:5px;font-size:14px;padding:10px 2px}.cue-bank button svg{width:19px;height:19px}.cue-bank small{font-size:12px}}
 @media(min-width:761px) and (max-width:1040px){.updates{display:none}.navrow{width:96%}nav{gap:8px;font-size:12px}}
 @media(min-width:761px) and (max-width:920px){nav{font-size:12px;gap:8px}.updates{display:none}}
 @media(max-width:540px){.music-panel{padding-top:24px}.music-panel .song span{font-size:13px}}

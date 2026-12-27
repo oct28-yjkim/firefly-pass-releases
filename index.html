@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>반딧불 협곡 | Firefly Pass · 타워 디펜스</title>
   <meta name="theme-color" content="#071b24">
-  <meta name="description" content="반딧불을 옮겨 여섯 전장의 사원을 지키세요. 수비대의 해와 달 진화, 구미호 장막 해제, 영구 연구의 새 효과를 만나 보세요.">
+  <meta name="description" content="반딧불을 옮겨 여섯 전장의 사원을 지키세요. 해와 달 진화부터 장막 파괴와 승리까지, 전투와 성장에 맞춘 새 효과음 33종을 만나 보세요.">
   <link rel="canonical" href="https://oct28-yjkim.github.io/firefly-pass-releases/">
   <meta property="og:title" content="반딧불 협곡 · Firefly Pass">
   <meta property="og:type" content="website">
@@ -13,13 +13,13 @@
   <meta property="og:url" content="https://oct28-yjkim.github.io/firefly-pass-releases/">
   <meta property="og:image" content="https://oct28-yjkim.github.io/firefly-pass-releases/assets/share.jpg?v=0220">
   <meta property="og:image:alt" content="달빛 아래 반딧불을 바라보는 호랑이와 까치">
-  <meta property="og:description" content="군무로 구미호의 장막을 깨고, 해와 달의 가호로 수비대를 진화시키세요.">
+  <meta property="og:description" content="군무로 구미호의 장막을 깨고, 수비대를 진화시키세요. 새 효과음 6종을 바로 들어볼 수 있습니다.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="lantern.svg?v=0220" type="image/svg+xml">
   <link rel="preload" href="assets/cover.webp?v=0220" as="image">
   <link rel="preload" href="assets/display.woff2?v=0220" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0230">
-  <script defer src="page.js?v=0230"></script>
+  <link rel="stylesheet" href="style.css?v=0240">
+  <script defer src="page.js?v=0240"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -36,7 +36,7 @@
     <a class="brand" href="#intro"><img src="lantern.svg?v=0220" alt="" width="35" height="45">반딧불 협곡</a>
     <nav id="sections" aria-label="페이지 메뉴">
       <a href="#intro" aria-current="location">게임 소개</a>
-      <a href="#effects">새 효과</a>
+      <a href="#effects">효과음</a>
       <a href="#music">음악</a>
       <a href="#growth">영구 연구</a>
       <a href="#fusion">합성</a>
@@ -66,15 +66,25 @@
           <a class="btn primary" href="https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Windows 다운로드</a>
           <button class="btn watch" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>플레이 영상</button>
         </div>
-        <div class="meta"><span>Windows 64비트</span><span>한국어</span><span id="version">v0.23.0</span><span id="size">101.9 MB</span></div>
+        <div class="meta"><span>Windows 64비트</span><span>한국어</span><span id="version">v0.24.0</span><span id="size">101.9 MB</span></div>
       </div>
     </div>
-    <a class="down" href="#effects" aria-label="새 효과 보기 / See new effects"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m6 14 12 10 12-10" stroke-width="1.5"/><path d="m15 10 3 4 3-4-3-4Z" fill="currentColor" stroke="none"/></svg></a>
+    <a class="down" href="#effects" aria-label="효과음 듣기 / Hear the effects"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m6 14 12 10 12-10" stroke-width="1.5"/><path d="m15 10 3 4 3-4-3-4Z" fill="currentColor" stroke="none"/></svg></a>
   </section>
   <section id="effects" class="block open-field" aria-labelledby="effects-title">
     <div class="wrap">
-      <h2 id="effects-title"><i></i>전투와 성장의 순간<i></i></h2>
-      <p class="lead">독이 번지는 길부터 사원을 지킨 마지막 잎까지, 새 효과를 만나 보세요.<span lang="en">Follow the spread of poison and see when Last Leaf saves the shrine.</span></p>
+      <h2 id="effects-title"><i></i>소리로 듣는 반딧불 협곡<i></i></h2>
+      <p class="lead">새 효과음 33종 중 여섯 가지를 골라 들어 보세요.<span lang="en">Hear six of the 33 new sounds from Firefly Pass.</span></p>
+      <div class="cue-bank" role="group" aria-label="게임 효과음 미리듣기 / Preview sound effects">
+        <button type="button" data-cue="sun" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>해 진화<small lang="en">Sun</small></span></button>
+        <button type="button" data-cue="moon" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>달 진화<small lang="en">Moon</small></span></button>
+        <button type="button" data-cue="veil" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>장막 파괴<small lang="en">Veil break</small></span></button>
+        <button type="button" data-cue="rescue" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>마지막 잎<small lang="en">Last Leaf</small></span></button>
+        <button type="button" data-cue="fusion" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>포탑 합성<small lang="en">Fusion</small></span></button>
+        <button type="button" data-cue="victory" aria-pressed="false"><svg aria-hidden="true"><use href="#play"/></svg><span>승리<small lang="en">Victory</small></span></button>
+      </div>
+      <audio id="cue-player" preload="none"></audio>
+      <p id="cue-error" role="status" hidden>재생하지 못했습니다. 다시 눌러 주세요.<br><span lang="en">Playback failed. Please try again.</span></p>
       <div class="chapter-tabs" role="group" aria-label="새 효과 / New effects">
         <button type="button" aria-pressed="true" aria-controls="effects-0">진화 · Evolution</button>
         <button type="button" aria-pressed="false" aria-controls="effects-1">장막 · Veil</button>
@@ -828,7 +838,7 @@
 <dialog id="media" aria-label="플레이 영상 및 게임 화면">
   <div class="viewer">
     <div class="viewer-bar"><span id="media-title"></span><button class="round close" type="button" aria-label="닫기" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
-    <video hidden controls playsinline preload="none" poster="assets/effects-veil.webp?v=0230" aria-label="게임 음악과 여섯 전장의 전투 영상 / Music and gameplay"><source src="assets/gameplay.mp4?v=0230" type="video/mp4"><track kind="captions" src="assets/korean.vtt?v=0230" srclang="ko" label="한국어"></video>
+    <video hidden controls playsinline preload="none" poster="assets/effects-veil.webp?v=0240" aria-label="게임 음악과 여섯 전장의 전투 영상 / Music and gameplay"><source src="assets/gameplay.mp4?v=0240" type="video/mp4"><track kind="captions" src="assets/korean.vtt?v=0240" srclang="ko" label="한국어"></video>
     <img hidden class="large" alt="">
     <div class="viewer-arrows"><button type="button" class="prev round" aria-label="이전 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
       <button type="button" class="next round" aria-label="다음 화면"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>

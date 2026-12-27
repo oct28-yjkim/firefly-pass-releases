@@ -73,10 +73,36 @@ const slides = [
 $('#total').textContent = String(slides.length).padStart(2,'0');
 const viewer = $('#media');
 const video = $('video');
-const tracks = $$('#music audio');
-for (const media of [...tracks, video]) {
+const cuePlayer = $('#cue-player');
+const cueButtons = $$('.cue-bank button');
+function markCue(current) {
+  for (const button of cueButtons) button.setAttribute('aria-pressed',String(button===current));
+}
+for (const button of cueButtons) {
+  button.addEventListener('click', async () => {
+    $('#cue-error').hidden = true;
+    if (button.getAttribute('aria-pressed') === 'true') {
+      cuePlayer.pause();
+      markCue(null);
+      return;
+    }
+    markCue(button);
+    cuePlayer.src = 'assets/cue-' + button.dataset.cue + '.wav?v=0240';
+    try {
+      await cuePlayer.play();
+    } catch (error) {
+      if (error.name !== 'AbortError') {
+        markCue(null);
+        $('#cue-error').hidden = false;
+      }
+    }
+  });
+}
+cuePlayer.addEventListener('pause', () => { if (cuePlayer.paused) markCue(null); });
+const tracks = [...$$('#music audio'), cuePlayer, video];
+for (const media of tracks) {
   media.addEventListener('play', () => {
-    for (const other of tracks) if (other !== media) other.pause();
+    if (!media.paused) for (const other of tracks) if (other !== media) other.pause();
   });
 }
 const large = $('.large');
@@ -153,7 +179,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.23.0 · 전투와 성장 / Combat and upgrades';
+    $('#media-title').textContent = '반딧불 협곡 v0.24.0 · 전투와 성장 / Combat and upgrades';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
