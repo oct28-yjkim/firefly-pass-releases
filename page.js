@@ -42,7 +42,7 @@ const lessons = $$('.choices button');
 const abilityImage = $('#ability-image');
 function demonstrate(button) {
   lessons.forEach(item => item.setAttribute('aria-pressed', String(button === item)));
-  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0170';
+  abilityImage.src = 'assets/'+button.dataset.scene+'.webp?v=0180';
   abilityImage.alt = button.dataset.alt;
 }
 lessons.forEach(button => button.addEventListener('click', () => demonstrate(button)));
@@ -79,7 +79,7 @@ function select(index) {
   current = (index + slides.length) % slides.length;
   const [file, title, caption, alt] = slides[current];
   const image = $('.screen img');
-  image.src = 'assets/'+file+'.webp?v=0170';
+  image.src = 'assets/'+file+'.webp?v=0180';
   image.alt = alt;
   $('#scene-title').textContent = title;
   $('#scene-text').textContent = caption;
@@ -101,7 +101,7 @@ select(0);
 $$('.prev,.next').forEach(button => button.addEventListener('click', () =>
   stepImage((button.classList.contains('next') ? 1 : -1))));
 const regions = [...$$('.region'),...$$('.foe'),...$$('.relic-view'),...$$('.panorama'),...$$('.tower-look')];
-for (const group of $$('.chapter-tabs')) {
+for (const group of $$('.chapter-tabs,.unit-switch')) {
   const tabs = [...group.querySelectorAll('button')];
   tabs.forEach(tab=>tab.addEventListener('click',()=>{
     tabs.forEach(item=>{
@@ -126,7 +126,7 @@ function viewRegion(index) {
   const card = regions[regionIndex];
   const name = card ? card.querySelector('b').textContent : '스테이지 선택';
   const image = card?.querySelector('img');
-  large.src = image?.src ?? 'assets/stages.webp?v=0170';
+  large.src = image?.src ?? 'assets/stages.webp?v=0180';
   large.alt = card?.dataset.name ? name+' 적 도감. '+card.nextElementSibling.textContent : image?.alt ?? '전장 여섯 곳의 미리보기와 난이도, 최고 방어 기록을 보여 주는 스테이지 선택 화면';
   $('#media-title').textContent = name;
   video.hidden = true;
@@ -147,7 +147,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.17.0 · 숲 수비대와 3단계 강화';
+    $('#media-title').textContent = '반딧불 협곡 v0.18.0 · 수비대 강화와 해·달 진화';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }
