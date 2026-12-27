@@ -4,6 +4,40 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
+## v0.18.0 숲 수비대의 진화 · Defender evolutions
+
+### 숲 수비대의 강화와 진화 · Defender paths and evolutions
+
+**게임 시작 → 스테이지 선택 → D**로 자유 방어에 들어가세요. **V**는 병사, **C**는 목책 선택창입니다. 병사는 6종 중 최대 3명, 목책은 3종 합계 22개까지 놓을 수 있습니다.
+
+Press **D** on Stage Select for Free Defense. Press **V** for soldiers or **C** for barricades. Deploy up to three soldiers across six classes and 22 barriers across three types.
+
+| 단축키 · Key | 수비대 · Defender | 금화 · Gold | 역할 · Role |
+|---|---|---:|---|
+| 8 | 백호병 · Tiger guard | 70 | 저지 시간과 대기 시간을 조절하세요.<br>Hold a target longer or recover sooner. |
+| Q | 달토끼 · Moon rabbit | 85 | 속사와 장거리 저격을 선택하세요.<br>Choose faster shots or longer range. |
+| W | 망치곰 · Hammer bear | 110 | 망치로 한 번에 여러 적을 공격하세요.<br>Strike groups of enemies with a single swing. |
+| R | 서리여우 · Frost fox | 95 | 강한 감속에 빙결을 더해 보세요.<br>Slow enemies and add a short freeze. |
+| A | 번개까치 · Storm magpie | 105 | 적 사이로 번개를 이어 후열까지 맞히세요.<br>Chain lightning through the back line. |
+| S | 약초너구리 · Herbalist | 95 | 약병으로 3초간 독 피해를 줍니다.<br>Poison enemies for three seconds. |
+| 7 | 목책 · Barricade | 10 | 저렴한 목책에 가시와 덫을 달아 보세요.<br>Add spikes and traps to a basic wall. |
+| Z | 가시덩굴 · Thorn hedge | 40 | 지나는 적에게 독을 묻히고 발을 묶으세요.<br>Poison passing enemies and slow them down. |
+| X | 번개장승 · Storm totem | 55 | 좁은 통로를 만들어 연쇄 번개로 지키세요.<br>Defend a narrow gap with chain lightning. |
+
+배치한 병사나 목책을 클릭하고 **U**를 누르세요. 2단계에서 방향 하나를 고르고 3단계에서 그 방향의 두 특성 중 하나를 고릅니다. 이후 해 또는 달의 가호로 무료 진화합니다. Esc로 미뤘다면 U로 다시 열 수 있습니다.
+
+Click a deployed soldier or barricade and press **U**. Choose one of three paths at tier 2, then one of its two traits at tier 3. Pick a free solar or lunar evolution. Press Esc to defer, then U to reopen.
+
+유닛마다 기본, 2단계, 3단계, 해와 달 진화의 다섯 모습이 있습니다. 전체 45개 외형과 108가지 전투 조합을 추가했습니다. 준비 중 **9**로 철거하면 강화비까지 돌려받습니다.
+
+Each unit has five looks across its base, two upgrades and two final forms. That gives 45 appearances and 108 combat builds. Remove a unit with **9** between waves for a full refund.
+
+[강화와 진화 비교 · Compare all paths](https://oct28-yjkim.github.io/firefly-pass-releases/#defense) · [플레이 영상 · Gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
+
+Windows 64비트용입니다. ZIP 전체를 풀고 `FireflyPass.exe`를 실행하세요. 코드 서명이 없어 Windows 경고가 표시될 수 있습니다.
+
+For 64-bit Windows. Extract the entire ZIP and launch `FireflyPass.exe`. The build is unsigned, so Windows may show a warning.
+
 ## v0.17.0 숲 수비대 · Woodland defenders
 
 ### 자유 방어 지원군 · Free Defense reinforcements
@@ -30,7 +64,7 @@ Prices are in gold per tier. **Click a deployed unit, then press U or select Upg
 
 Victory now features a glowing firefly medal and confetti. New effects distinguish upgrades, tower evolution, placement, removal, sales, shrine hits, and shield blocks. Each soldier has a distinct attack animation.
 
-[자유 방어와 강화 화면 · Free Defense and upgrades](https://oct28-yjkim.github.io/firefly-pass-releases/#defense) · [48초 영상 · Gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[자유 방어와 강화 화면 · Free Defense and upgrades](https://oct28-yjkim.github.io/firefly-pass-releases/#defense) · [48초 영상 · Gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 Windows 64비트용입니다. ZIP을 모두 풀고 `FireflyPass.exe`를 실행하세요. 코드 서명이 없어 Windows 경고가 표시될 수 있습니다.
 
@@ -60,7 +94,7 @@ Choose **Start Game → Stage Select → D**. Hold off ten waves from three gate
 
 Press **F → 1–6 → Enter** on the main menu or before wave one. Bandi is balanced. Chorong widens the beam, Sobok slows enemies, Yeoni rewards relays, Hoya boosts dance damage, and Dalkong charges faster per shot. Your choice is saved. In Endless mode, all six use the same stats.
 
-[자유 방어 배치 예시 · Sample layouts](https://oct28-yjkim.github.io/firefly-pass-releases/#defense) · [반디 비교 · Meet the guardians](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [48초 영상 · Gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[자유 방어 배치 예시 · Sample layouts](https://oct28-yjkim.github.io/firefly-pass-releases/#defense) · [반디 비교 · Meet the guardians](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [48초 영상 · Gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 Windows 64비트용입니다. ZIP을 모두 풀고 `FireflyPass.exe`를 실행하세요. 코드 서명이 없어 Windows 경고가 표시될 수 있습니다.
 
@@ -95,7 +129,7 @@ Moving arrows mark active routes. An × marks a closed route. Check the current 
 
 Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, and decreased on Ember Kiln. Gold rewards, tower costs and existing saves are unchanged.
 
-[경로와 전투 화면 비교 · Compare routes and battles](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상 · Watch gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[경로와 전투 화면 비교 · Compare routes and battles](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상 · Watch gameplay](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 ## 포탑별 테크트리 · Tower upgrades
 
@@ -114,7 +148,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 | 독초탑 | 포자 → 전염 | 꽃비탑으로 진화하면 한 발로 최대 다섯 마리를 중독시킵니다. |
 | 월광탑 | 그믐 → 거인 사냥 | 보스에게 주는 직접 피해가 20% 늘고 일반 적에게 주는 피해는 10% 줄어듭니다. |
 
-[포탑별 강화 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [여섯 전장](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[포탑별 강화 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [여섯 전장](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 ## 포탑과 진화
 
@@ -132,11 +166,11 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 - 일반 모드에서는 공방에서 두 포탑을 각각 세 단계까지 강화할 수 있습니다. 무한 모드에서는 여섯 포탑을 모두 기본 성능으로 사용합니다.
 - 기존 강화와 별, 장비, 이 PC의 무한 기록을 유지합니다. 시작 금화와 웨이브 보상은 그대로입니다.
 
-[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0170)
+[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0180)
 
 ## 반딧불 여정
 
-[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0170)
+[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0180)
 
 ### 월드맵과 별 18개
 
@@ -188,7 +222,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 - 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
 - 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
 
-[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0170) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0180) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 ## 전술과 금화
 
@@ -212,7 +246,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -224,7 +258,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 
 적 도감에서 12종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0170) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0170) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0170)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0180) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0180) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0180)
 
 ## 기존 전장의 몬스터
 
@@ -239,7 +273,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 - 일반 모드에서는 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 월드맵을 열어 다음 전장을 선택할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0170)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0180)
 
 ## 새싹 반디 기준 능력 · Bandi’s base abilities
 
@@ -250,7 +284,7 @@ Final boss health increased on Moonlit Bamboo, Lotus Ferry and Sunset Fortress, 
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0170) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0170)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0180) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0180)
 
 ## 처음 플레이할 때
 
