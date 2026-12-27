@@ -153,7 +153,7 @@ function showMedia(movie) {
   $('.viewer-arrows').hidden = movie;
   viewer.showModal();
   if (movie) {
-    $('#media-title').textContent = '반딧불 협곡 v0.22.0 · 협곡의 두 선율 / Music and gameplay';
+    $('#media-title').textContent = '반딧불 협곡 v0.23.0 · 전투와 성장 / Combat and upgrades';
     video.play().catch(() => { /* 브라우저가 재생을 보류하면 기본 재생 버튼을 사용한다. */ });
   } else select(current);
 }

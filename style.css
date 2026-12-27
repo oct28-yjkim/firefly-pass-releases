@@ -373,5 +373,7 @@ dialog::backdrop{background:#000b12e6;backdrop-filter:blur(8px)}
 .music-panel audio{display:block;width:100%;height:44px;border-radius:24px}
 .music-panel audio:focus-visible{outline:2px solid #92fbe1;outline-offset:4px}
 .music-panel strong{color:var(--gold)}
+#effects .chapter-tabs{max-width:650px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:761px) and (max-width:1040px){.updates{display:none}.navrow{width:96%}nav{gap:8px;font-size:12px}}
 @media(min-width:761px) and (max-width:920px){nav{font-size:12px;gap:8px}.updates{display:none}}
 @media(max-width:540px){.music-panel{padding-top:24px}.music-panel .song span{font-size:13px}}
