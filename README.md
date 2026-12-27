@@ -4,25 +4,30 @@
 
 **[게임 소개 페이지와 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/)**　·　**[Windows 64비트 게임 다운로드 (.zip)](https://github.com/oct28-yjkim/firefly-pass-releases/releases/latest/download/FireflyPass-Windows.zip)**　·　[업데이트 내역](https://github.com/oct28-yjkim/firefly-pass-releases/releases)
 
-## v0.13.0 포탑 테크트리와 실행 파일 아이콘
+## v0.14.0 포탑별 강화와 여섯 전장의 새 길
 
-### 포탑마다 선택하는 강화 경로
+### 여섯 포탑의 전용 테크트리
 
-전투 중 포탑을 클릭하고 **U**를 누르세요. 게임이 잠시 멈추고 강화 비용, 남을 금화, 공격력, 초당 발사 횟수와 사거리를 비교할 수 있습니다. 카드나 숫자 키로 확정하세요. 선택 전에 Esc로 닫으면 금화를 쓰지 않습니다.
+건설한 포탑을 선택하고 **U**를 누르세요. 2단계에서 강화 방향 세 가지를 비교하고, 3단계에서는 그 방향에 맞는 특성 두 가지 중 하나를 고릅니다. 마지막 진화는 무료입니다. 강화 창을 열면 전투가 멈추고, 선택 전에 Esc를 누르면 금화를 쓰지 않습니다.
 
-| 2단계 방향 | 3단계 특성 |
-| --- | --- |
-| 1 · 균형 | 정공법으로 기존 성능 유지 또는 매의 눈으로 사거리 확대 |
-| 2 · 강타 | 보스에게 강한 거인 사냥 또는 체력이 낮은 적을 노리는 마무리 |
-| 3 · 속사 | 사거리를 줄이고 더 자주 쏘는 근접 연사 또는 체력이 높은 적을 노리는 기습 |
+새로운 강화 방향 18개와 특성 36개를 조합해 보세요. 진화까지 고르면 포탑마다 12가지 조합이 있습니다.
 
-3단계에 도달하면 두 진화 중 하나를 무료로 선택합니다. 진화를 미뤘거나 완성한 경로를 다시 보려면 U를 누르세요. 여섯 포탑 모두 테크트리가 적용되며 선택은 해당 포탑을 판매할 때까지 유지됩니다. 강화 비용, 금화 보상과 75% 판매 환급률은 그대로입니다.
+| 포탑 | 추천 조합 | 효과 |
+| --- | --- | --- |
+| 연노탑 | 철시 → 파갑시 | 빙갑거북의 얼음 갑옷을 한 발로 깨뜨립니다. |
+| 화포탑 | 산탄포 → 충격파 | 폭발에 맞은 적을 0.35초 동안 늦춥니다. |
+| 서리탑 | 눈보라 → 눈사태 | 빙하탑으로 진화하면 둔화 반경이 106까지 넓어집니다. |
+| 솟대탑 | 피뢰침 → 구름다리 | 적 사이에 번개가 옮겨 가는 거리가 118에서 158로 늘어납니다. |
+| 독초탑 | 포자 → 전염 | 꽃비탑으로 진화하면 한 발로 최대 다섯 마리를 중독시킵니다. |
+| 월광탑 | 그믐 → 거인 사냥 | 보스에게 주는 직접 피해가 20% 늘고 일반 적에게 주는 피해는 10% 줄어듭니다. |
 
-### Windows 실행 파일 아이콘
+### 여섯 전장의 새 길
 
-ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP 자체는 Windows의 압축 파일 아이콘으로 보입니다.
+- 반딧불 협곡의 큰 굽이, 달빛 대숲의 지그재그 다리, 눈꽃 고개의 비탈길에서는 한 포탑이 여러 구간을 노릴 자리를 찾아보세요.
+- 연꽃 나루에서는 적이 같은 교차점을 두 번 지납니다. 노을 성곽에서는 두 길이 교차한 뒤 사원 앞에서 합쳐집니다. 불꽃 가마에서는 나선길 안쪽 세 곳에 놓인 불씨를 활용하세요.
+- 웨이브를 시작하기 전에 움직이는 화살표로 진행 방향을 확인할 수 있습니다. 새 길에 맞춰 네 전장의 마지막 보스 체력을 조정했습니다. 금화 보상과 강화 비용, 기존 저장 기록은 유지됩니다.
 
-[포탑 강화 화면 살펴보기](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0130)
+[포탑별 강화 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#tech) · [여섯 전장](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
 
 ## 포탑과 진화
 
@@ -40,11 +45,11 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 - 일반 모드에서는 공방에서 두 포탑을 각각 세 단계까지 강화할 수 있습니다. 무한 모드에서는 여섯 포탑을 모두 기본 성능으로 사용합니다.
 - 기존 강화와 별, 장비, 이 PC의 무한 기록을 유지합니다. 시작 금화와 웨이브 보상은 그대로입니다.
 
-[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0130)
+[포탑 6종과 진화 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#towers) · [두 포탑의 실전 배치](https://oct28-yjkim.github.io/firefly-pass-releases/assets/moon-fight.webp?v=0140)
 
 ## 반딧불 여정
 
-[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0130) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0130)
+[월드맵과 전투 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#journey) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140) · [구미호 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-11.webp?v=0140)
 
 ### 월드맵과 별 18개
 
@@ -96,7 +101,7 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 - 한 판에 두 번, 한 웨이브에 한 번까지 쓸 수 있습니다. 적이 없거나 전투 준비 중이면 횟수가 줄지 않습니다. 새 판을 시작하면 다시 두 번 쓸 수 있습니다.
 - 전투 금화와 반딧가루 보상은 그대로입니다. 공방에 표시하던 웨이브 기본 보상은 실제 지급량인 반딧가루 1개로 바로잡았습니다.
 
-[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0130) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0130)
+[보물별 발동 장면](https://oct28-yjkim.github.io/firefly-pass-releases/#treasures) · [보물 장착 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/charms.webp?v=0140) · [48초 플레이 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
 
 ## 전술과 금화
 
@@ -120,7 +125,7 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 - 도깨비 주머니는 처치 시 35% 확률로 2금화를 지급하며 웨이브당 최대 10금화입니다. 상단의 후원은 웨이브 시작 때 15금화를 줍니다. 숨은 보물은 40금화, 달빛 엽전은 25금화, 행운 두 장 보너스는 15금화입니다.
 - 반복 축복인 범의 기세는 공격력 +3%로 조정했습니다. 웨이브당 기본 반딧가루는 1개로 줄였고 무결점 보너스는 유지했습니다. 이미 모은 반딧가루, 유물, 공방 강화와 전장 기록은 그대로입니다.
 
-[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0130)
+[축복 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/#scenes) · [날씨와 보스전 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
 
 ## 여섯 전장, 60개 웨이브
 
@@ -132,7 +137,7 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 
 적 도감에서 12종의 능력과 공략을 볼 수 있습니다. 기존 전장 기록과 공방 강화, 유물, 반딧가루는 유지됩니다.
 
-[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0130) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0130) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0130)
+[이무기 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-8.webp?v=0140) · [금빛 해태 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-9.webp?v=0140) · [불가사리 도감](https://oct28-yjkim.github.io/firefly-pass-releases/assets/foe-10.webp?v=0140)
 
 ## 기존 전장의 몬스터
 
@@ -147,7 +152,7 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 - 일반 모드에서는 전장마다 10개씩 총 60개 웨이브가 있습니다. 1~5번 전장 중 하나를 완주하면 결과 화면에서 월드맵을 열어 다음 전장을 선택할 수 있습니다.
 - 최고 방어 웨이브와 완주 횟수는 전장별로 기록합니다. 반딧가루, 포탑 강화와 보물, 유물은 모든 전장에서 공유합니다.
 
-[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0130)
+[여섯 전장 둘러보기](https://oct28-yjkim.github.io/firefly-pass-releases/#stages) · [스테이지 선택 화면](https://oct28-yjkim.github.io/firefly-pass-releases/assets/stages.webp?v=0140)
 
 ## 수호 반디
 
@@ -158,7 +163,7 @@ ZIP을 풀면 **FireflyPass.exe**에 반딧불 아이콘이 표시됩니다. ZIP
 
 첫 판에는 길 양쪽에 연노탑과 화포탑을 놓고 적이 그 사이에 들어오면 반디를 옮겨 보세요.
 
-[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0130) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0130)
+[능력별 화면 보기](https://oct28-yjkim.github.io/firefly-pass-releases/#guardian) · [빛 잇기 조준 예시](https://oct28-yjkim.github.io/firefly-pass-releases/assets/aim.webp?v=0140) · [전투 영상](https://oct28-yjkim.github.io/firefly-pass-releases/assets/gameplay.mp4?v=0140)
 
 ## 처음 플레이할 때
 
